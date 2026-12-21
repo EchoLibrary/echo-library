@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2767030",
+    "game_name": "Marvel Rivals",
+    "file_name": "2767030.lua",
+    "file_size_bytes": 1387,
+    "size_text": "1\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1584703213754519753/2767030.lua?ex=6b2afd60\u0026is=6b29abe0\u0026hm=942bced639c31b91ae1934efa5db4fe5ded6744f0b6a660da7654a3a419117df\u0026",
+    "discord_message_id": "1584703213649526958",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-21T22:45:03.5549851Z"
+  },
+  {
     "app_id": "2507950",
     "game_name": "Delta Force",
     "file_name": "2507950.lua",
