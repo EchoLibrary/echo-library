@@ -1,0 +1,10 @@
+window.ECHO_SITE_CONFIG = {
+  SITE_NAME: "Echo",
+  SITE_TAGLINE: "مكتبة الألعاب",
+  GAMES_JSON_URL: "./data/games.json",
+  HUGGINGFACE_REPO: "",
+  REQUIRE_LICENSE_ON_DOWNLOAD: true,
+  SUPABASE_URL: "",
+  SUPABASE_ANON_KEY: "",
+  REFRESH_SECONDS: 60
+};

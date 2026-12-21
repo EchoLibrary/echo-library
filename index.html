@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Echo — مكتبة الألعاب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="config.js"></script>
+  <style>
+    :root {
+      --bg: #070a12;
+      --surface: #0d1322;
+      --card: #11192c;
+      --card-hover: #16213a;
+      --line: rgba(148, 163, 184, 0.12);
+      --line-glow: rgba(56, 189, 248, 0.45);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --cyan: #38bdf8;
+      --blue: #3b82f6;
+      --violet: #8b5cf6;
+      --emerald: #10b981;
+      --gold: #f59e0b;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Cairo", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(900px 420px at 88% -8%, rgba(56, 189, 248, 0.18), transparent 60%),
+        radial-gradient(750px 380px at 10% 2%, rgba(139, 92, 246, 0.16), transparent 58%),
+        radial-gradient(700px 360px at 50% 100%, rgba(16, 185, 129, 0.08), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+
+    /* Sticky Glass Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(7, 10, 18, 0.78);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 13px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo {
+      width: 44px; height: 44px; border-radius: 12px; overflow: hidden;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(139, 92, 246, 0.25));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 0 22px rgba(56, 189, 248, 0.22);
+      flex-shrink: 0; display: grid; place-items: center; font-weight: 900; color: var(--cyan);
+    }
+    .brand-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .brand-title {
+      font-size: 20px; font-weight: 900; letter-spacing: 0.4px;
+      background: linear-gradient(90deg, #ffffff, #7dd3fc);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; line-height: 1.15;
+    }
+    .brand-sub { font-size: 12px; color: var(--muted); font-weight: 600; }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      height: 40px; padding: 0 16px; border-radius: 11px; border: 1px solid var(--line);
+      background: rgba(17, 25, 44, 0.85); color: var(--text);
+      font-size: 13.5px; font-weight: 700; cursor: pointer; transition: all 0.18s ease;
+    }
+    .btn:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+      background: var(--card-hover); transform: translateY(-1px);
+    }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+    .btn-upgrade {
+      background: linear-gradient(135deg, #f59e0b, #f97316, #ec4899);
+      border: none; color: #fff; font-weight: 800;
+      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.28);
+    }
+    .btn-upgrade:hover {
+      filter: brightness(1.08);
+      box-shadow: 0 8px 26px rgba(249, 115, 22, 0.42);
+      background: linear-gradient(135deg, #f59e0b, #f97316, #ec4899);
+    }
+    .btn-upgrade.active {
+      background: linear-gradient(135deg, #10b981, #059669);
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--cyan), var(--blue), var(--violet));
+      border: none; color: #fff; font-weight: 800;
+      box-shadow: 0 6px 18px rgba(56, 189, 248, 0.24);
+    }
+    .btn-primary:hover {
+      filter: brightness(1.1);
+      background: linear-gradient(135deg, var(--cyan), var(--blue), var(--violet));
+    }
+
+    /* Container */
+    .container { max-width: 1320px; margin: 0 auto; padding: 26px 22px 64px; }
+
+    /* Cinematic Hero */
+    .hero {
+      position: relative; overflow: hidden; border-radius: 22px;
+      padding: 32px 28px; margin-bottom: 26px;
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      background:
+        radial-gradient(600px 260px at 0% 0%, rgba(139, 92, 246, 0.26), transparent 65%),
+        radial-gradient(650px 280px at 100% 100%, rgba(56, 189, 248, 0.22), transparent 65%),
+        linear-gradient(135deg, #0d1426 0%, #111b33 55%, #0c1428 100%);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.38);
+    }
+    .hero-top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 20px; flex-wrap: wrap; margin-bottom: 22px;
+    }
+    .hero h1 { font-size: clamp(26px, 3.6vw, 38px); font-weight: 900; line-height: 1.2; margin-bottom: 6px; }
+    .hero h1 span {
+      background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p { color: #cbd5e1; font-size: 14.5px; max-width: 560px; }
+
+    .stats { display: flex; gap: 12px; flex-wrap: wrap; }
+    .stat-card {
+      min-width: 132px; padding: 12px 16px; border-radius: 14px;
+      background: rgba(7, 10, 18, 0.52); border: 1px solid rgba(148, 163, 184, 0.16);
+      backdrop-filter: blur(8px);
+    }
+    .stat-label { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    .stat-val {
+      font-size: 20px; font-weight: 900;
+      background: linear-gradient(90deg, #7dd3fc, #c4b5fd);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    /* Search Bar Row */
+    .controls { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; }
+    .search-input, .select-input {
+      height: 46px; border-radius: 12px; border: 1px solid rgba(148, 163, 184, 0.18);
+      background: rgba(7, 10, 18, 0.72); color: var(--text); padding: 0 16px;
+      font-size: 14px; outline: none; transition: 0.18s;
+    }
+    .search-input:focus, .select-input:focus {
+      border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+    }
+    .select-input { min-width: 170px; cursor: pointer; }
+
+    /* Game Grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(295px, 1fr)); gap: 18px; }
+    .card {
+      background: linear-gradient(180deg, #11192c, #0d1424);
+      border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+      display: flex; flex-direction: column;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px); border-color: var(--line-glow);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 28px rgba(56, 189, 248, 0.14);
+    }
+    .cover-wrap { position: relative; aspect-ratio: 460 / 215; overflow: hidden; background: #091020; }
+    .cover-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+    .card:hover .cover-wrap img { transform: scale(1.05); }
+    .cover-fallback {
+      width: 100%; height: 100%; display: grid; place-items: center;
+      font-size: 14px; color: var(--muted); background: linear-gradient(135deg, #0c1a30, #16213a);
+    }
+    .cover-grad {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(13, 20, 36, 0.85), transparent 55%); pointer-events: none;
+    }
+    .appid-chip {
+      position: absolute; bottom: 9px; left: 10px; padding: 2px 9px; border-radius: 8px;
+      font-size: 11px; font-weight: 800; background: rgba(7, 10, 18, 0.82);
+      border: 1px solid rgba(56, 189, 248, 0.35); color: #7dd3fc; direction: ltr; cursor: pointer;
+    }
+    .card-body { padding: 15px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .game-title { font-size: 16.5px; font-weight: 800; color: #f8fafc; line-height: 1.3; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 6px; font-size: 11.5px; color: var(--muted); }
+    .chip {
+      padding: 2px 9px; border-radius: 8px; background: rgba(7, 10, 18, 0.6);
+      border: 1px solid rgba(148, 163, 184, 0.14); direction: ltr;
+      max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .card-actions { margin-top: auto; padding-top: 6px; display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+    .empty-state {
+      grid-column: 1 / -1; text-align: center; padding: 54px 20px;
+      border-radius: var(--radius); border: 1px dashed rgba(148, 163, 184, 0.22);
+      background: rgba(13, 19, 34, 0.55); color: var(--muted); font-size: 15px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center; margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
+      font-size: 14px; font-weight: 800; letter-spacing: 0.6px;
+      background: linear-gradient(90deg, #7dd3fc, #c4b5fd);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(3, 6, 14, 0.8);
+      backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center;
+      z-index: 100; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%; max-width: 440px;
+      background: linear-gradient(180deg, #11192c, #0b1120);
+      border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 20px; padding: 26px;
+      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.55);
+    }
+    .modal h2 { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
+    .modal p { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .target-game {
+      padding: 9px 12px; border-radius: 10px;
+      background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.25);
+      font-size: 13px; font-weight: 700; color: #7dd3fc; margin-bottom: 12px;
+    }
+    .key-input {
+      width: 100%; height: 46px; border-radius: 11px; border: 1px solid rgba(56, 189, 248, 0.3);
+      background: #070a12; color: var(--cyan); font-size: 15px; font-weight: 800;
+      text-align: center; direction: ltr; letter-spacing: 1px; margin-bottom: 12px; outline: none;
+    }
+    .key-input:focus { border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15); }
+    .msg { font-size: 12.5px; margin-top: 9px; min-height: 18px; }
+    .msg.ok { color: #6ee7b7; }
+    .msg.err { color: #fca5a5; }
+
+    .toast {
+      position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(16px);
+      background: #0f172a; border: 1px solid var(--cyan); color: #fff;
+      padding: 10px 20px; border-radius: 999px; font-size: 13px; font-weight: 700;
+      opacity: 0; pointer-events: none; transition: 0.2s; z-index: 200;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 720px) {
+      .controls { grid-template-columns: 1fr; }
+      .hero { padding: 22px 18px; }
+      .nav-inner { padding: 11px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-logo" id="brandLogo">
+          <img src="echo_logo.png" alt="Echo" onerror="this.remove(); document.getElementById('brandLogo').textContent='E';" />
+        </div>
+        <div>
+          <div class="brand-title" id="siteName">Echo</div>
+          <div class="brand-sub" id="siteTagline">مكتبة الألعاب</div>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <button class="btn btn-upgrade" id="upgradeBtn" type="button">⚡ ترقية</button>
+        <button class="btn" id="refreshBtn" type="button">↻ تحديث</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <h1>مكتبة ألعاب <span>Echo</span></h1>
+          <p>تصفح أحدث الألعاب وابحث بالاسم أو رقم Steam، ونزّل مباشرة بكل سهولة.</p>
+        </div>
+        <div class="stats">
+          <div class="stat-card">
+            <div class="stat-label">الألعاب المتوفرة</div>
+            <div class="stat-val" id="statCount">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">إجمالي الحجم</div>
+            <div class="stat-val" id="statSize">0 MB</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">آخر تحديث</div>
+            <div class="stat-val" id="statLast" style="font-size:16px; padding-top:3px;">—</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input id="searchInput" class="search-input" type="search" placeholder="ابحث باسم اللعبة أو AppID..." />
+        <select id="sortSelect" class="select-input" aria-label="ترتيب">
+          <option value="newest">الأحدث</option>
+          <option value="name">الأبجدي</option>
+          <option value="size">الأكبر حجماً</option>
+        </select>
+        <button class="btn btn-primary" style="height:46px; padding:0 22px;" type="button" id="clearFiltersBtn">الكل</button>
+      </div>
+    </section>
+
+    <section class="grid" id="gamesGrid"></section>
+
+    <footer>Echo</footer>
+  </main>
+
+  <!-- Upgrade / License Modal -->
+  <div class="modal-backdrop" id="licenseModal">
+    <div class="modal">
+      <h2 id="modalTitle">⚡ ترقية الحساب</h2>
+      <p>أدخل مفتاح الترخيص المفعّل في التطبيق لتفعيل التنزيل المباشر لجميع الألعاب.</p>
+      <div class="target-game" id="targetGameBox" style="display:none;"></div>
+      <input class="key-input" id="licenseKeyInput" placeholder="ECHO-XXXX-XXXX-XXXX" />
+      <div style="display:flex; gap:8px;">
+        <button class="btn btn-primary" style="flex:1; height:44px;" id="verifyLicenseBtn" type="button">تفعيل الآن</button>
+        <button class="btn" style="height:44px;" type="button" onclick="closeModal()">إلغاء</button>
+      </div>
+      <div class="msg" id="licenseMsg"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const LICENSE_KEY_STORAGE = "echo_active_license_v2";
+    let allGames = [];
+    let pendingDownload = null;
+
+    function normalizeHfRepo(raw) {
+      let s = String(raw || "").trim().replace(/^\/+|\/+$/g, "");
+      s = s.replace(/^https?:\/\/huggingface\.co\/datasets\//i, "");
+      const cut = s.search(/\/(tree|resolve)\//i);
+      if (cut > 0) s = s.slice(0, cut);
+      return s.replace(/^\/+|\/+$/g, "");
+    }
+
+    function getConfig() {
+      const b = window.ECHO_SITE_CONFIG || {};
+      return {
+        SITE_NAME: b.SITE_NAME || "Echo",
+        SITE_TAGLINE: b.SITE_TAGLINE || "مكتبة الألعاب",
+        GAMES_JSON_URL: (b.GAMES_JSON_URL || "./data/games.json").trim(),
+        HUGGINGFACE_REPO: normalizeHfRepo(b.HUGGINGFACE_REPO || ""),
+        REQUIRE_LICENSE_ON_DOWNLOAD: b.REQUIRE_LICENSE_ON_DOWNLOAD !== false,
+        SUPABASE_URL: (b.SUPABASE_URL || "").trim().replace(/\/+$/, ""),
+        SUPABASE_ANON_KEY: (b.SUPABASE_ANON_KEY || "").trim(),
+        REFRESH_SECONDS: Number(b.REFRESH_SECONDS) || 60
+      };
+    }
+
+    function getSavedLicense() {
+      return (localStorage.getItem(LICENSE_KEY_STORAGE) || "").trim();
+    }
+
+    function updateUpgradeButton() {
+      const btn = document.getElementById("upgradeBtn");
+      const key = getSavedLicense();
+      if (key) {
+        btn.classList.add("active");
+        btn.textContent = "✓ حساب مفعّل";
+        btn.title = key;
+      } else {
+        btn.classList.remove("active");
+        btn.textContent = "⚡ ترقية";
+        btn.title = "تفعيل الترخيص";
+      }
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window._tt);
+      window._tt = setTimeout(() => el.classList.remove("show"), 2400);
+    }
+
+    function formatBytes(bytes) {
+      const b = Number(bytes) || 0;
+      if (b >= 1024 ** 3) return (b / 1024 ** 3).toFixed(2) + " GB";
+      if (b >= 1024 ** 2) return (b / 1024 ** 2).toFixed(2) + " MB";
+      if (b >= 1024) return (b / 1024).toFixed(1) + " KB";
+      return b + " B";
+    }
+
+    function formatRelativeDate(iso) {
+      if (!iso) return "—";
+      const d = new Date(iso);
+      if (isNaN(d)) return "—";
+      const diffMin = Math.floor((Date.now() - d.getTime()) / 60000);
+      if (diffMin < 1) return "الآن";
+      if (diffMin < 60) return `منذ ${diffMin} د`;
+      const diffHr = Math.floor(diffMin / 60);
+      if (diffHr < 24) return `منذ ${diffHr} س`;
+      const diffDay = Math.floor(diffHr / 24);
+      if (diffDay < 30) return `منذ ${diffDay} ي`;
+      return d.toLocaleDateString("ar-IQ");
+    }
+
+    function escapeHtml(s) {
+      return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    async function fetchHuggingFaceGames(repo) {
+      if (!repo || !repo.includes("/")) return [];
+      const list = [];
+      try {
+        const res = await fetch(`https://huggingface.co/datasets/${repo}/resolve/main/games_catalog.json?t=${Date.now()}`);
+        if (!res.ok) return list;
+        const data = await res.json();
+        const items = Array.isArray(data) ? data : (Array.isArray(data.games) ? data.games : []);
+        for (const it of items) {
+          const appId = String(it.app_id || it.AppId || it.appid || "").trim();
+          if (!appId) continue;
+          const fileName = it.file_name || it.FileName || `${appId}.zip`;
+          list.push({
+            app_id: appId,
+            game_name: it.game_name || it.Name || it.name || `Game ${appId}`,
+            file_name: fileName,
+            file_size_bytes: Number(it.file_size_bytes || it.SizeBytes || 0),
+            size_text: it.size_text || "",
+            cover_url: it.cover_url || `https://cdn.cloudflare.steamstatic.com/steam/apps/${appId}/header.jpg`,
+            download_url: it.download_url || it.Url || `https://huggingface.co/datasets/${repo}/resolve/main/${encodeURIComponent(fileName)}`,
+            published_at: it.published_at || it.UpdatedAtUtc || null
+          });
+        }
+      } catch {}
+      return list;
+    }
+
+    async function loadGames() {
+      const cfg = getConfig();
+      document.getElementById("siteName").textContent = cfg.SITE_NAME;
+      document.getElementById("siteTagline").textContent = cfg.SITE_TAGLINE;
+
+      const merged = new Map();
+      const upsert = g => {
+        const key = (g.app_id && g.app_id !== "N/A") ? `id:${g.app_id}` : `file:${g.file_name}`;
+        if (!merged.has(key)) merged.set(key, g);
+      };
+
+      try {
+        const sep = cfg.GAMES_JSON_URL.includes("?") ? "&" : "?";
+        const res = await fetch(`${cfg.GAMES_JSON_URL}${sep}t=${Date.now()}`);
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data)) data.forEach(upsert);
+        }
+      } catch {}
+
+      if (cfg.HUGGINGFACE_REPO) {
+        const hfGames = await fetchHuggingFaceGames(cfg.HUGGINGFACE_REPO);
+        hfGames.forEach(upsert);
+      }
+
+      allGames = Array.from(merged.values());
+      render();
+    }
+
+    function render() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const sort = document.getElementById("sortSelect").value;
+
+      let list = allGames.filter(g => !q || [g.game_name, g.app_id, g.file_name].some(v => String(v || "").toLowerCase().includes(q)));
+      list.sort((a, b) => {
+        if (sort === "name") return String(a.game_name || a.file_name || "").localeCompare(String(b.game_name || b.file_name || ""));
+        if (sort === "size") return (Number(b.file_size_bytes) || 0) - (Number(a.file_size_bytes) || 0);
+        return new Date(b.published_at || 0) - new Date(a.published_at || 0);
+      });
+
+      const totalBytes = allGames.reduce((s, g) => s + (Number(g.file_size_bytes) || 0), 0);
+      document.getElementById("statCount").textContent = allGames.length;
+      document.getElementById("statSize").textContent = formatBytes(totalBytes);
+      document.getElementById("statLast").textContent = allGames.length
+        ? formatRelativeDate(allGames.map(g => g.published_at).filter(Boolean).sort().pop())
+        : "—";
+
+      const grid = document.getElementById("gamesGrid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty-state">لا توجد ألعاب مطابقة لبحثك حالياً.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(g => {
+        const appId = escapeHtml(g.app_id || "N/A");
+        const title = escapeHtml(g.game_name || g.file_name || `Game ${appId}`);
+        const fileName = escapeHtml(g.file_name || `${appId}.zip`);
+        const sizeLabel = escapeHtml(g.size_text || formatBytes(g.file_size_bytes));
+        const cover = g.cover_url || (/^\d+$/.test(g.app_id || "") ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${g.app_id}/header.jpg` : "");
+        const steamUrl = /^\d+$/.test(g.app_id || "") ? `https://store.steampowered.com/app/${g.app_id}/` : "";
+        const dlUrl = escapeHtml(g.download_url || "");
+
+        return `
+          <article class="card">
+            <div class="cover-wrap">
+              ${cover
+                ? `<img src="${escapeHtml(cover)}" alt="${title}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\\'cover-fallback\\'>${title}</div>'" />`
+                : `<div class="cover-fallback">${title}</div>`}
+              <div class="cover-grad"></div>
+              <span class="appid-chip" title="اضغط للنسخ" onclick="copyText('${appId}', 'تم نسخ AppID: ${appId}')">ID: ${appId}</span>
+            </div>
+            <div class="card-body">
+              <div class="game-title">${title}</div>
+              <div class="meta-row">
+                <span class="chip" title="${fileName}">${fileName}</span>
+                <span class="chip">${sizeLabel}</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary" type="button"
+                  data-appid="${appId}" data-name="${title}" data-file="${fileName}" data-url="${dlUrl}"
+                  onclick="onDownloadClick(this)">⬇ تنزيل الملف</button>
+                ${steamUrl ? `<a class="btn" href="${steamUrl}" target="_blank" rel="noopener">Steam ↗</a>` : ``}
+              </div>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    function executeDownload(item) {
+      if (!item.url) {
+        showToast("رابط التنزيل غير متوفر لهذه اللعبة حالياً.");
+        return;
+      }
+      const a = document.createElement("a");
+      a.href = item.url;
+      a.download = item.file || "game.zip";
+      a.target = "_blank";
+      a.rel = "noopener";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      showToast(`✓ جاري تنزيل ${item.name}`);
+    }
+
+    function onDownloadClick(btn) {
+      const item = {
+        appId: btn.dataset.appid || "N/A",
+        name: btn.dataset.name || "Game",
+        file: btn.dataset.file || "game.zip",
+        url: btn.dataset.url || ""
+      };
+      const cfg = getConfig();
+      if (!cfg.REQUIRE_LICENSE_ON_DOWNLOAD || getSavedLicense()) {
+        executeDownload(item);
+        return;
+      }
+      pendingDownload = item;
+      openModal(`ترقية لتنزيل ${item.name}`, `اللعبة: ${item.name}`);
+    }
+
+    function openModal(title, targetText) {
+      document.getElementById("modalTitle").textContent = `⚡ ${title || "ترقية الحساب"}`;
+      const tg = document.getElementById("targetGameBox");
+      if (targetText) { tg.textContent = targetText; tg.style.display = "block"; }
+      else { tg.style.display = "none"; }
+      document.getElementById("licenseMsg").textContent = "";
+      document.getElementById("licenseKeyInput").value = "";
+      document.getElementById("licenseModal").classList.add("open");
+      setTimeout(() => document.getElementById("licenseKeyInput").focus(), 50);
+    }
+
+    function closeModal() {
+      document.getElementById("licenseModal").classList.remove("open");
+      pendingDownload = null;
+    }
+
+    async function verifyLicense() {
+      const key = document.getElementById("licenseKeyInput").value.trim().toUpperCase();
+      const msg = document.getElementById("licenseMsg");
+      const btn = document.getElementById("verifyLicenseBtn");
+      if (key.length < 4) {
+        msg.className = "msg err";
+        msg.textContent = "يرجى إدخال مفتاح ترخيص صحيح.";
+        return;
+      }
+
+      const cfg = getConfig();
+      if (!cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) {
+        msg.className = "msg err";
+        msg.textContent = "لم يتم ضبط إعدادات التراخيص (Supabase) في config.js بعد.";
+        return;
+      }
+
+      btn.disabled = true;
+      msg.className = "msg";
+      msg.textContent = "جاري التحقق من الترخيص...";
+
+      try {
+        const res = await fetch(`${cfg.SUPABASE_URL}/rest/v1/rpc/echo_verify_license_web`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            apikey: cfg.SUPABASE_ANON_KEY,
+            Authorization: `Bearer ${cfg.SUPABASE_ANON_KEY}`
+          },
+          body: JSON.stringify({ p_key: key })
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (!data || !data.valid) {
+          msg.className = "msg err";
+          msg.textContent = (data && data.message) ? data.message : "كود الترخيص غير صالح.";
+          return;
+        }
+        localStorage.setItem(LICENSE_KEY_STORAGE, data.license_key || key);
+        updateUpgradeButton();
+        msg.className = "msg ok";
+        msg.textContent = "✓ تم التفعيل بنجاح!";
+        const item = pendingDownload;
+        setTimeout(() => {
+          closeModal();
+          if (item) executeDownload(item);
+        }, 500);
+      } catch {
+        msg.className = "msg err";
+        msg.textContent = "تعذر التحقق من الترخيص الآن. حاول مرة ثانية.";
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => showToast(text));
+      } else { showToast(msg); }
+    }
+
+    document.getElementById("upgradeBtn").addEventListener("click", () => {
+      const k = getSavedLicense();
+      if (k && confirm(`الحساب مفعّل بالترخيص: ${k}\nهل تريد إزالته من هذا المتصفح؟`)) {
+        localStorage.removeItem(LICENSE_KEY_STORAGE);
+        updateUpgradeButton();
+      } else if (!k) {
+        pendingDownload = null;
+        openModal("ترقية الحساب");
+      }
+    });
+    document.getElementById("refreshBtn").addEventListener("click", () => { loadGames(); showToast("تم تحديث القائمة"); });
+    document.getElementById("verifyLicenseBtn").addEventListener("click", verifyLicense);
+    document.getElementById("licenseKeyInput").addEventListener("keydown", e => { if (e.key === "Enter") verifyLicense(); });
+    document.getElementById("searchInput").addEventListener("input", render);
+    document.getElementById("sortSelect").addEventListener("change", render);
+    document.getElementById("clearFiltersBtn").addEventListener("click", () => {
+      document.getElementById("searchInput").value = "";
+      document.getElementById("sortSelect").value = "newest";
+      render();
+    });
+    document.getElementById("licenseModal").addEventListener("click", e => { if (e.target.id === "licenseModal") closeModal(); });
+
+    updateUpgradeButton();
+    loadGames();
+    setInterval(loadGames, (getConfig().REFRESH_SECONDS || 60) * 1000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "app_id": "1245620",
+    "game_name": "ELDEN RING",
+    "file_name": "1245620_elden_ring.zip",
+    "file_size_bytes": 1843200,
+    "size_text": "1.76 MB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
+    "download_url": "",
+    "discord_message_id": null,
+    "source_label": "Discord + GitHub",
+    "published_at": "2026-12-20T12:00:00Z"
+  },
+  {
+    "app_id": "1091500",
+    "game_name": "Cyberpunk 2077",
+    "file_name": "1091500_cyberpunk.zip",
+    "file_size_bytes": 2516582,
+    "size_text": "2.40 MB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+    "download_url": "",
+    "discord_message_id": null,
+    "source_label": "Discord + GitHub",
+    "published_at": "2026-12-20T10:30:00Z"
+  },
+  {
+    "app_id": "1174180",
+    "game_name": "Red Dead Redemption 2",
+    "file_name": "1174180_rdr2.zip",
+    "file_size_bytes": 3250585,
+    "size_text": "3.10 MB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+    "download_url": "",
+    "discord_message_id": null,
+    "source_label": "Discord + GitHub",
+    "published_at": "2026-12-20T08:15:00Z"
+  }
+]
