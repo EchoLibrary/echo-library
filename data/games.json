@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4348910",
+    "game_name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+    "file_name": "4348910.lua",
+    "file_size_bytes": 801,
+    "size_text": "0\u066B8 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/8e4007011f88fe325fc27b05f676420682c8c6fd/header_alt_assets_3.jpg?t=1797226482",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1584699203735527505/4348910.lua?ex=6b2af9a4\u0026is=6b29a824\u0026hm=941ed00d1da641f49f7e5a5a479cda7a745412e7dfa8c7b1911bca428ba1cb30\u0026",
+    "discord_message_id": "1584699203630923961",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-21T22:29:07.4870942Z"
+  },
+  {
     "app_id": "4262460",
     "game_name": "ROB RUN",
     "file_name": "4262460.lua",
