@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3513350",
+    "game_name": "Wuthering Waves",
+    "file_name": "3513350.lua",
+    "file_size_bytes": 562,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/e8eba9795ee09675873ba60232a7ddcc4f222ad9/header.jpg?t=1794439536",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1584699148396134541/3513350.lua?ex=6b2af997\u0026is=6b29a817\u0026hm=9104e0c6ef6cbbc3c961318a43f7bf1f7e2f3c8c4407be152d2389dbd319034f\u0026",
+    "discord_message_id": "1584699148609921157",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-21T22:28:54.4114685Z"
+  },
+  {
     "app_id": "3393110",
     "game_name": "AION 2",
     "file_name": "3393110.lua",
