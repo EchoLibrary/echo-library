@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2950340",
+    "game_name": "LEGO\u00AE Harry Potter\u2122 Collection",
+    "file_name": "2950340.lua",
+    "file_size_bytes": 643,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg?t=1781547985",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585037362239643668/2950340.lua?ex=6b2c3493\u0026is=6b2ae313\u0026hm=e978b2d4f9d0a353f516416dcfe28949b4e1886f325eb6c412b64ea3e8338002\u0026",
+    "discord_message_id": "1585037362054963297",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:52:39.0776684Z"
+  },
+  {
     "app_id": "21140",
     "game_name": null,
     "file_name": "21140.lua",
