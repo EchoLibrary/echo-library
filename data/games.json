@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2671040",
+    "game_name": "Crusader Kings III: Couture of the Capets",
+    "file_name": "2671040.lua",
+    "file_size_bytes": 278,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2671040/header.jpg?t=1776775586",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020793484611705/2671040.lua?ex=6b2c2525\u0026is=6b2ad3a5\u0026hm=189ba3e23497389df8b183612516c3543d26e6a8e4c03651b39031acb669b96b\u0026",
+    "discord_message_id": "1585020793417367735",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:46:50.2847918Z"
+  },
+  {
     "app_id": "2671030",
     "game_name": "Crusader Kings III Creator Pack: North African Attire",
     "file_name": "2671030.lua",
