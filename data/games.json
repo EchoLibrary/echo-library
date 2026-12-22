@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "951650",
+    "game_name": "American Truck Simulator - Classic Stripes Paint Jobs Pack",
+    "file_name": "951650.lua",
+    "file_size_bytes": 293,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/951650/3b98fa26193b720611cc9680fb93d4da74334aa9/header.jpg?t=1754922003",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018583266627584/951650.lua?ex=6b2c2316\u0026is=6b2ad196\u0026hm=985a14fe6bbfc1c9fb2d336ae0beb030ad8a17e8052e74eda74373c792c4b5b9\u0026",
+    "discord_message_id": "1585018583187071180",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:38:03.3475389Z"
+  },
+  {
     "app_id": "800370",
     "game_name": "American Truck Simulator - Oregon",
     "file_name": "800370.lua",
