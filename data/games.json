@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "925650",
+    "game_name": "Euro Truck Simulator 2 - Space Paint Jobs Pack",
+    "file_name": "925650.lua",
+    "file_size_bytes": 281,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/925650/f9d7a270859e162bd642cd8c9f391882d333d78c/header.jpg?t=1753961505",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585035117188087878/925650.lua?ex=6b2c327c\u0026is=6b2ae0fc\u0026hm=19832a3d9dc853fec8b5bec9cf189e6b1aba0f7c19187e81548e03f67e0b76cb\u0026",
+    "discord_message_id": "1585035117095559261",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:43:44.7204810Z"
+  },
+  {
     "app_id": "925580",
     "game_name": "Euro Truck Simulator 2 - Beyond the Baltic Sea",
     "file_name": "925580.lua",
