@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "304020",
+    "game_name": "Euro Truck Simulator 2 - Polish Paint Jobs Pack",
+    "file_name": "304020.lua",
+    "file_size_bytes": 282,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304020/9ccd2ff0b22444de9f823b6808bf13114c43df2a/header.jpg?t=1764571423",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034332370636922/304020.lua?ex=6b2c31c1\u0026is=6b2ae041\u0026hm=de8c439b621c2d3d91165560d73aa3acad283822d8b2981703b7acfe641af647\u0026",
+    "discord_message_id": "1585034332236685364",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:36.7488787Z"
+  },
+  {
     "app_id": "3034950",
     "game_name": "Euro Truck Simulator 2 - K\u00E4ssbohrer Trailer Pack",
     "file_name": "3034950.lua",
