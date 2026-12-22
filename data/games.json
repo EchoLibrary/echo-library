@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2780800",
+    "game_name": "Euro Truck Simulator 2 - JCB Equipment Pack",
+    "file_name": "2780800.lua",
+    "file_size_bytes": 280,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780800/7096c6492bc240b19dfbebbda4510ae1b7844b82/header.jpg?t=1753958239",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034163441115146/2780800.lua?ex=6b2c3199\u0026is=6b2ae019\u0026hm=bfe0cf0660ff92c996abd36a34518d289a81bf34ef7fda931179235dd3144034\u0026",
+    "discord_message_id": "1585034163294183498",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:56.7757043Z"
+  },
+  {
     "app_id": "266930",
     "game_name": "Euro Truck Simulator 2 - Ice Cold Paint Jobs Pack",
     "file_name": "266930.lua",
