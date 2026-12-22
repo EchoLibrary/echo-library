@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "304214",
+    "game_name": "Euro Truck Simulator 2 - High Power Cargo Pack",
+    "file_name": "304214.lua",
+    "file_size_bytes": 281,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304214/63246fbf7c7848255a1ecc3233d1313737c0bbaa/header.jpg?t=1778742768",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034418811314347/304214.lua?ex=6b2c31d5\u0026is=6b2ae055\u0026hm=cec9d2ed25cb723cd2832d6fa57ab39a407963a9132d1d9cbfefeb62702dc46f\u0026",
+    "discord_message_id": "1585034419109105694",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:41:00.8237721Z"
+  },
+  {
     "app_id": "304213",
     "game_name": "Euro Truck Simulator 2 - Canadian Paint Jobs Pack",
     "file_name": "304213.lua",
