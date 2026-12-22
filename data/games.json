@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1296730",
+    "game_name": "Crusader Kings III: Garments of the Holy Roman Empire",
+    "file_name": "1296730.lua",
+    "file_size_bytes": 331,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296730/header.jpg?t=1776775452",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020559199182848/1296730.lua?ex=6b2c24ed\u0026is=6b2ad36d\u0026hm=f2db564eabeeea925511ab83d34c84401d2ea217a37e1309c05d9c9c2cab47a9\u0026",
+    "discord_message_id": "1585020559291453532",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:45:54.4370846Z"
+  },
+  {
     "app_id": "517640",
     "game_name": "Cyber Chicken - OST",
     "file_name": "517640.lua",
