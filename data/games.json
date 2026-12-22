@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4886340",
+    "game_name": "Beat Saber - Kendrick Lamar \u2013 tv off (Feat. Lefty Gunplay)",
+    "file_name": "4886340.lua",
+    "file_size_bytes": 569,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886340/e4f2d08b5c74eaafbab2bd59ed52bfceae9f5e6b/header.jpg?t=1787834887",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053874694266887/4886340.lua?ex=6b2c43f4\u0026is=6b2af274\u0026hm=30f651ccda7cfb2af1217fc47e0f042f39987c13d8fa5bbfdc144e41fbd72d86\u0026",
+    "discord_message_id": "1585053874601853102",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:58:16.3413644Z"
+  },
+  {
     "app_id": "4756020",
     "game_name": "Beat Saber - YUNGBLUD - Zombie",
     "file_name": "4756020.lua",
