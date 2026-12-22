@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2671070",
+    "game_name": "Crusader Kings III: Roads to Power",
+    "file_name": "2671070.lua",
+    "file_size_bytes": 271,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2671070/header.jpg?t=1776775698",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020835196960778/2671070.lua?ex=6b2c252f\u0026is=6b2ad3af\u0026hm=7c1206cfc8d38d2d9f333b92960dadb71a87ddae4f8fda61926bfb1df59a1c46\u0026",
+    "discord_message_id": "1585020834970472710",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:47:00.3104600Z"
+  },
+  {
     "app_id": "2671060",
     "game_name": "Crusader Kings III: Legends of the Dead",
     "file_name": "2671060.lua",
