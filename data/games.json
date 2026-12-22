@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2604420",
+    "game_name": "Euro Truck Simulator 2 - Greece",
+    "file_name": "2604420.lua",
+    "file_size_bytes": 268,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2604420/cebe22adfddfdec1d60f73217a85ed2e68df1563/header.jpg?t=1753957826",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034130184339506/2604420.lua?ex=6b2c3191\u0026is=6b2ae011\u0026hm=4aeb2bad37c1ac9ffffc905bb471d5f992c91fa5ab5edab685e239cb0d314f99\u0026",
+    "discord_message_id": "1585034130050130064",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:49.0204004Z"
+  },
+  {
     "app_id": "258460",
     "game_name": "Euro Truck Simulator 2 - Halloween Paint Jobs Pack",
     "file_name": "258460.lua",
