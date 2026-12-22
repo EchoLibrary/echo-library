@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2313540",
+    "game_name": "Crusader Kings III: Legacy of Persia",
+    "file_name": "2313540.lua",
+    "file_size_bytes": 273,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2313540/header.jpg?t=1776775741",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020722957520896/2313540.lua?ex=6b2c2514\u0026is=6b2ad394\u0026hm=8b91a7541ebc878f2b4ce91e12ccd9750985209d3ac2fd8c624834d9639bfe62\u0026",
+    "discord_message_id": "1585020722848473101",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:46:34.8448044Z"
+  },
+  {
     "app_id": "2311930",
     "game_name": "Crusader Kings III: Elegance of the Empire",
     "file_name": "2311930.lua",
