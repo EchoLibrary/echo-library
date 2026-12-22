@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3390980",
+    "game_name": "DaemonBride:ADDITIONAL GAIN",
+    "file_name": "3390980.lua",
+    "file_size_bytes": 564,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3390980/header.jpg?t=1767101631",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585026164634681554/3390980.lua?ex=6b2c2a26\u0026is=6b2ad8a6\u0026hm=8eb452859438491657c7bd0f52174e5465927b408f3d0a8e4da93353e1ac2f9d\u0026",
+    "discord_message_id": "1585026164831952959",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:08:10.7527169Z"
+  },
+  {
     "app_id": "3385970",
     "game_name": "Beyond Sandbox",
     "file_name": "3385970.lua",
