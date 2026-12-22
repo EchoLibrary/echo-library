@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "933610",
+    "game_name": "Euro Truck Simulator 2 - Krone Trailer Pack",
+    "file_name": "933610.lua",
+    "file_size_bytes": 278,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/933610/3bd212120bb993d2fb5cd64d265ffbb3e1dd2504/header.jpg?t=1783067381",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585035135814729830/933610.lua?ex=6b2c3280\u0026is=6b2ae100\u0026hm=808b0a8e120720ce819714cbb5f56ad361d1d6753128a30402727ef77f7537e0\u0026",
+    "discord_message_id": "1585035135714074658",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:43:48.5092168Z"
+  },
+  {
     "app_id": "925650",
     "game_name": "Euro Truck Simulator 2 - Space Paint Jobs Pack",
     "file_name": "925650.lua",
