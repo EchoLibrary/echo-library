@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "292320",
+    "game_name": "Euro Truck Simulator 2 - Force of Nature Paint Jobs Pack",
+    "file_name": "292320.lua",
+    "file_size_bytes": 291,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292320/bf50057f65fb0db00fd67c5af749fcfd35cfc445/header.jpg?t=1754468040",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034206554366183/292320.lua?ex=6b2c31a3\u0026is=6b2ae023\u0026hm=e9879466e4b2119c99d08ecd69ec35db00af08175ac27312580a7f7dacce5763\u0026",
+    "discord_message_id": "1585034206415818766",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:07.1575400Z"
+  },
+  {
     "app_id": "2833100",
     "game_name": "Euro Truck Simulator 2 - Schmitz Cargobull Trailer Pack",
     "file_name": "2833100.lua",
