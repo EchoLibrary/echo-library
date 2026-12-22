@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235734",
+    "game_name": "The Sims\u2122 4 Get To Work",
+    "file_name": "1235734.lua",
+    "file_size_bytes": 3273,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235734/header.jpg?t=1757964370",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042095310377010/1235734.lua?ex=6b2c38fc\u0026is=6b2ae77c\u0026hm=a354248b4a8bbe12b82bc349e022110c1365f1199109c725c24a785a209e2c48\u0026",
+    "discord_message_id": "1585042095213903967",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:11:27.7192738Z"
+  },
+  {
     "app_id": "1235733",
     "game_name": "The Sims\u2122 4 Seasons",
     "file_name": "1235733.lua",
