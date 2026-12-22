@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3315560",
+    "game_name": "Crusader Kings III Creator Pack: High Medieval Warfare Attire",
+    "file_name": "3315560.lua",
+    "file_size_bytes": 298,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3315560/840ebd72ec07e806cd4baaf5c5472d802d685d0c/header.jpg?t=1776775194",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585021021671395499/3315560.lua?ex=6b2c255b\u0026is=6b2ad3db\u0026hm=8f5bff7e5cd43b25ab5bd679836905a805b8337c3fc34e647c5c91945249d14d\u0026",
+    "discord_message_id": "1585021021499433012",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:47:44.6039357Z"
+  },
+  {
     "app_id": "3315550",
     "game_name": "Crusader Kings III Creator Pack: Arctic Attire",
     "file_name": "3315550.lua",
