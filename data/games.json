@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235764",
+    "game_name": "The Sims\u2122 4 Holiday Celebration Pack",
+    "file_name": "1235764.lua",
+    "file_size_bytes": 3241,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235764/header.jpg?t=1773768272",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042468141932684/1235764.lua?ex=6b2c3955\u0026is=6b2ae7d5\u0026hm=707baa2f567cc4e223c4b4064f79b695a164473ffa02e8a5f406cfa9b011081a\u0026",
+    "discord_message_id": "1585042468016099443",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:12:56.6815070Z"
+  },
+  {
     "app_id": "1235763",
     "game_name": "The Sims\u2122 4 Kids Room Stuff",
     "file_name": "1235763.lua",
