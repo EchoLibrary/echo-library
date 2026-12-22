@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3768760",
+    "game_name": "007 First Light",
+    "file_name": "3768760.lua",
+    "file_size_bytes": 2044,
+    "size_text": "2\u066B0 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585000073740161024/3768760.lua?ex=6b2c11d9\u0026is=6b2ac059\u0026hm=9d88ef83512becf35902da2ef3f77e5d5f6665bbb631d107061c9f9083aa47bb\u0026",
+    "discord_message_id": "1585000074084089936",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T18:24:28.6838011Z"
+  },
+  {
     "app_id": "4604660",
     "game_name": "Honel\u0027s Identification",
     "file_name": "4604660.lua",
