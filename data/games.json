@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2114760",
+    "game_name": "Crusader Kings III: Friends \u0026 Foes",
+    "file_name": "2114760.lua",
+    "file_size_bytes": 271,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114760/header.jpg?t=1761671853",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020660134977668/2114760.lua?ex=6b2c2505\u0026is=6b2ad385\u0026hm=bb621bca5ccc71c51e64c1571294542c5492621d66bf0d65d19b588c57a4c2bd\u0026",
+    "discord_message_id": "1585020660080443424",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:46:18.0607972Z"
+  },
+  {
     "app_id": "1303184",
     "game_name": "Crusader Kings III: Fate of Iberia",
     "file_name": "1303184.lua",
