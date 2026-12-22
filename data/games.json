@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1967690",
+    "game_name": "American Truck Simulator - Lode King \u0026 Prestige Trailers Pack",
+    "file_name": "1967690.lua",
+    "file_size_bytes": 298,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967690/f705636ba902836a2e9fe2611e47214b25dd6ebb/header.jpg?t=1754044243",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585017972483952670/1967690.lua?ex=6b2c2284\u0026is=6b2ad104\u0026hm=832fbb5d8392bb55bcfaeec27337b0cce9b58c82a18cb014b92933f3ac72d089\u0026",
+    "discord_message_id": "1585017972412383355",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:35:37.3988319Z"
+  },
+  {
     "app_id": "1811080",
     "game_name": "American Truck Simulator - Montana",
     "file_name": "1811080.lua",
