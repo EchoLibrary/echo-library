@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "620610",
+    "game_name": "American Truck Simulator - Heavy Cargo Pack",
+    "file_name": "620610.lua",
+    "file_size_bytes": 278,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620610/5548d2bcd4d5b86e60bb0da4dbbd36ed37e43eca/header.jpg?t=1781093315",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018529218961408/620610.lua?ex=6b2c2309\u0026is=6b2ad189\u0026hm=c92535b2e06aebc7e2f86bc670d64ee3d3aacad1eea255bb2669bafa7b8c399d\u0026",
+    "discord_message_id": "1585018529156174010",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:37:50.1415039Z"
+  },
+  {
     "app_id": "588600",
     "game_name": "American Truck Simulator - Valentine\u0027s Paint Jobs Pack",
     "file_name": "588600.lua",
