@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2671030",
+    "game_name": "Crusader Kings III Creator Pack: North African Attire",
+    "file_name": "2671030.lua",
+    "file_size_bytes": 290,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2671030/705f2499e70120e998407414e18c515563810277/header.jpg?t=1769781395",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020771468714014/2671030.lua?ex=6b2c2520\u0026is=6b2ad3a0\u0026hm=f68fa828b55ad2c0f2d1297bbfdc6d31917a7065d230c2173aff2dc394fb2e12\u0026",
+    "discord_message_id": "1585020771363721218",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:46:45.4091597Z"
+  },
+  {
     "app_id": "2313541",
     "game_name": "Crusader Kings III: Wards \u0026 Wardens",
     "file_name": "2313541.lua",
