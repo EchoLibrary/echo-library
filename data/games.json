@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3681010",
+    "game_name": "Nioh 3",
+    "file_name": "3681010.lua",
+    "file_size_bytes": 1654,
+    "size_text": "1\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg?t=1796892629",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585023755376140379/3681010.lua?ex=6b2c27e7\u0026is=6b2ad667\u0026hm=37ef5301062bc250bc3757b070e9f36dae39c882ef01ae40e1f475c514885abb\u0026",
+    "discord_message_id": "1585023755296440352",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:58:36.1095742Z"
+  },
+  {
     "app_id": "1225610",
     "game_name": "\u2200kashicverse -Malicious Wake-",
     "file_name": "1225610.lua",
