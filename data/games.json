@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235759",
+    "game_name": "The Sims\u2122 4 Spooky Stuff",
+    "file_name": "1235759.lua",
+    "file_size_bytes": 3237,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235759/header.jpg?t=1758487308",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042391033708726/1235759.lua?ex=6b2c3942\u0026is=6b2ae7c2\u0026hm=130a1522b516512bcec3c8187f47db7a4097ac368c4a8b1d3ea069d120433352\u0026",
+    "discord_message_id": "1585042390895566902",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:12:38.3990609Z"
+  },
+  {
     "app_id": "1235758",
     "game_name": "The Sims\u2122 4 Romantic Garden Stuff",
     "file_name": "1235758.lua",
