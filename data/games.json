@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235733",
+    "game_name": "The Sims\u2122 4 Seasons",
+    "file_name": "1235733.lua",
+    "file_size_bytes": 3262,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235733/header.jpg?t=1757964370",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042080613404722/1235733.lua?ex=6b2c38f8\u0026is=6b2ae778\u0026hm=23a3d4d2e0a19e1d9565f4eb6123f0fccd6f85da56b51fc279fdb603e189efb7\u0026",
+    "discord_message_id": "1585042080470663321",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:11:24.2232607Z"
+  },
+  {
     "app_id": "1235732",
     "game_name": "The Sims\u2122 4 Get Together",
     "file_name": "1235732.lua",
