@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "388471",
+    "game_name": "Euro Truck Simulator 2 - Michelin Fan Pack",
+    "file_name": "388471.lua",
+    "file_size_bytes": 277,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388471/0b7adc5cab0eb2573175e55d2602338c75b41879/header.jpg?t=1753962414",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034601238233162/388471.lua?ex=6b2c3201\u0026is=6b2ae081\u0026hm=21d4d6df4d8a847e5ff10754f9c3d829aceded70fcadf10f42ef349f9ee29729\u0026",
+    "discord_message_id": "1585034601133248554",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:41:40.9011039Z"
+  },
+  {
     "app_id": "388470",
     "game_name": "Euro Truck Simulator 2 - Cabin Accessories",
     "file_name": "388470.lua",
