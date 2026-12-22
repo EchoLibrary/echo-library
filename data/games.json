@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2004210",
+    "game_name": "Euro Truck Simulator 2 - West Balkans",
+    "file_name": "2004210.lua",
+    "file_size_bytes": 274,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2004210/1e291946eb2ca0b65895d1d6479aa657d6d68f71/header.jpg?t=1781789472",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034029646741625/2004210.lua?ex=6b2c3179\u0026is=6b2adff9\u0026hm=4318dec1919972404ef5d43cafc6a13141a8666790ba8e22c19b4217fa205cb1\u0026",
+    "discord_message_id": "1585034029575700605",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:24.5554016Z"
+  },
+  {
     "app_id": "1967650",
     "game_name": "Euro Truck Simulator 2 - Street Art Paint Jobs Pack",
     "file_name": "1967650.lua",
