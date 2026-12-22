@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "304211",
+    "game_name": "Euro Truck Simulator 2 - USA Paint Jobs Pack",
+    "file_name": "304211.lua",
+    "file_size_bytes": 279,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304211/8be64953d301bd1106f9de98983d00a48b3c93f3/header.jpg?t=1757324214",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034375144280174/304211.lua?ex=6b2c31cb\u0026is=6b2ae04b\u0026hm=3f2eba65a7866e58d9257678fb46a9ddaa19d264398671d3dd6690ceaf40f004\u0026",
+    "discord_message_id": "1585034374955540699",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:47.1375191Z"
+  },
+  {
     "app_id": "304210",
     "game_name": "Euro Truck Simulator 2 - Fantasy Paint Jobs Pack",
     "file_name": "304210.lua",
