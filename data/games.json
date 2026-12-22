@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1415692",
+    "game_name": "American Truck Simulator - Wyoming",
+    "file_name": "1415692.lua",
+    "file_size_bytes": 271,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415692/4f60bd308636047c52f89aa552e04a89281f056a/header.jpg?t=1754044775",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585017854447845527/1415692.lua?ex=6b2c2268\u0026is=6b2ad0e8\u0026hm=f1bea6ce72240c1db0d546b5f3966fe24d3ead9a8c5097732b0bbc901706e067\u0026",
+    "discord_message_id": "1585017854875410523",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:35:08.3334111Z"
+  },
+  {
     "app_id": "1209471",
     "game_name": "American Truck Simulator - Colorado",
     "file_name": "1209471.lua",
