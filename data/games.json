@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3678970",
+    "game_name": "TBH: Task Bar Hero",
+    "file_name": "3678970.lua",
+    "file_size_bytes": 875,
+    "size_text": "0\u066B9 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3678970/b48de3f04a98b775ffddf46616cb864bbf6c0a3d/header_alt_assets_2.jpg?t=1797832032",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1584993157517541487/3678970.lua?ex=6b2c0b68\u0026is=6b2ab9e8\u0026hm=012bc52b7cfc624e91963fd71b70e72c6550aee7fceec0ac5943a8ab2cc1bf4f\u0026",
+    "discord_message_id": "1584993157429592126",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T17:57:00.3452601Z"
+  },
+  {
     "app_id": "4150720",
     "game_name": "Drunken Goddess Reflux",
     "file_name": "4150720.lua",
