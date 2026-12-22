@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3354590",
+    "game_name": "Beat Saber - Metallica - \u0022Lux \u00C6terna\u0022",
+    "file_name": "3354590.lua",
+    "file_size_bytes": 521,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354590/header.jpg?t=1790252002",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053291383885864/3354590.lua?ex=6b2c4369\u0026is=6b2af1e9\u0026hm=7416f7a901aa9289c7dc5d29d1002ba2ce4f267753433f5f9e3eb2ba4ec52f4b\u0026",
+    "discord_message_id": "1585053291287543904",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:55:58.0994052Z"
+  },
+  {
     "app_id": "3354540",
     "game_name": "Beat Saber - Metallica - \u0022King Nothing\u0022",
     "file_name": "3354540.lua",
