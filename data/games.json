@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "297791",
+    "game_name": "Euro Truck Simulator 2 - UK Paint Jobs Pack",
+    "file_name": "297791.lua",
+    "file_size_bytes": 278,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/297791/b7bc322750d7c89129ee0d13882fe345b8e616d5/header.jpg?t=1754032409",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034235591266424/297791.lua?ex=6b2c31aa\u0026is=6b2ae02a\u0026hm=c386ea892109c9b28b3cdaf2ae037a57c0f2ac9f345b73a32033334a66b4a611\u0026",
+    "discord_message_id": "1585034235935203328",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:14.4841880Z"
+  },
+  {
     "app_id": "297790",
     "game_name": "Euro Truck Simulator 2 - Metallic Paint Jobs Pack",
     "file_name": "297790.lua",
