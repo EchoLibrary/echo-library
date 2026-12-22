@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "208491",
+    "game_name": "Assassin\u2019s Creed\u00AE III \u2013 The Hidden Secrets Pack",
+    "file_name": "208491.lua",
+    "file_size_bytes": 287,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208491/header.jpg?t=1682458968",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585012832171204608/208491.lua?ex=6b2c1dbb\u0026is=6b2acc3b\u0026hm=49cfac23d66d7f00b0f453f121c6cfdfd89d69d2f1f7d544980544454b50c429\u0026",
+    "discord_message_id": "1585012832540299397",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:15:11.0854056Z"
+  },
+  {
     "app_id": "201882",
     "game_name": "Assassin\u0027s Creed\u00AE Revelations - The Lost Archive",
     "file_name": "201882.lua",
