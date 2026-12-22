@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2455690",
+    "game_name": "Euro Truck Simulator 2 - Wielton Trailer Pack",
+    "file_name": "2455690.lua",
+    "file_size_bytes": 282,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2455690/490bf81095983ccefe65a88d5b8a75d57fe59b1e/header.jpg?t=1753958845",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034074538385408/2455690.lua?ex=6b2c3183\u0026is=6b2ae003\u0026hm=ed867f405b28037d4570e6a298618499defe1344c25be0ae7106c4456fa05022\u0026",
+    "discord_message_id": "1585034074454622230",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:35.3231993Z"
+  },
+  {
     "app_id": "227310",
     "game_name": "Euro Truck Simulator 2 - Going East!",
     "file_name": "227310.lua",
