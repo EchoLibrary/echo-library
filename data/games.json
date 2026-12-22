@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "214990",
+    "game_name": "Hearts of Iron III: Italian Vehicle Pack",
+    "file_name": "214990.lua",
+    "file_size_bytes": 275,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214990/header.jpg?t=1589808452",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039366743396493/214990.lua?ex=6b2c3671\u0026is=6b2ae4f1\u0026hm=638d991388c010b3c33650f1964557c7b91f3dd86a1c57e7e91c0e87bdd0c1e7\u0026",
+    "discord_message_id": "1585039366659768372",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:00:40.7506467Z"
+  },
+  {
     "app_id": "214988",
     "game_name": "Hearts of Iron III: Japanese Vehicle Spritepack",
     "file_name": "214988.lua",
