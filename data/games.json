@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1458155",
+    "game_name": "The Sims\u2122 4 Bust the Dust Kit",
+    "file_name": "1458155.lua",
+    "file_size_bytes": 2453,
+    "size_text": "2\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458155/header.jpg?t=1776703862",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042726775292017/1458155.lua?ex=6b2c3992\u0026is=6b2ae812\u0026hm=b0ed22ac6fca6792f609404080bdaebc651a46772be0b7c4092a5a60c09bb058\u0026",
+    "discord_message_id": "1585042726972428328",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:13:58.4439414Z"
+  },
+  {
     "app_id": "1458154",
     "game_name": "The Sims\u2122 4 Country Kitchen Kit",
     "file_name": "1458154.lua",
