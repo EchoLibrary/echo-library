@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "432710",
+    "game_name": "American Truck Simulator - Steampunk Paint Jobs Pack",
+    "file_name": "432710.lua",
+    "file_size_bytes": 287,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/432710/766563c63c811924a9e8f5a32a1d9c414ad71300/header.jpg?t=1754918070",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018381873188864/432710.lua?ex=6b2c22e6\u0026is=6b2ad166\u0026hm=237cf9c62244a79fa3d255acc0899137a076c893516cbbfbc8607de0a052ca32\u0026",
+    "discord_message_id": "1585018381814206526",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:37:14.9560060Z"
+  },
+  {
     "app_id": "422310",
     "game_name": null,
     "file_name": "422310.lua",
