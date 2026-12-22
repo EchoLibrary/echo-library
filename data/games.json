@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2187930",
+    "game_name": "American Truck Simulator - Wild West Paint Jobs Pack",
+    "file_name": "2187930.lua",
+    "file_size_bytes": 289,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2187930/7471afe7f15ee8e39a28007741b3ea64249a1389/header.jpg?t=1756187682",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585017991341543524/2187930.lua?ex=6b2c2289\u0026is=6b2ad109\u0026hm=794bc22ad6da6f2601c485808b87cf57c08d22bfe76d2ec9c7c835bd5e4f3dcc\u0026",
+    "discord_message_id": "1585017991236558911",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:35:41.9919183Z"
+  },
+  {
     "app_id": "1967690",
     "game_name": "American Truck Simulator - Lode King \u0026 Prestige Trailers Pack",
     "file_name": "1967690.lua",
