@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1967650",
+    "game_name": "Euro Truck Simulator 2 - Street Art Paint Jobs Pack",
+    "file_name": "1967650.lua",
+    "file_size_bytes": 288,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1967650/8f4b0230f7458cf03ffe0046284855810e7a3057/header.jpg?t=1753959493",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034012387442870/1967650.lua?ex=6b2c3175\u0026is=6b2adff5\u0026hm=d88cea5a2b4bfa0db890267e93526b6bb3fd831dd349f43bc7f6ccec6851ac42\u0026",
+    "discord_message_id": "1585034012202639394",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:21.3466645Z"
+  },
+  {
     "app_id": "1967640",
     "game_name": "Euro Truck Simulator 2 - Renault Trucks T Tuning Pack",
     "file_name": "1967640.lua",
