@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "461245",
+    "game_name": "Euro Truck Simulator 2 - South Korean Paint Jobs Pack",
+    "file_name": "461245.lua",
+    "file_size_bytes": 288,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/461245/d5e0977b95700cd2ddde67700b99ced3a46d3a52/header.jpg?t=1754028443",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034812346073240/461245.lua?ex=6b2c3233\u0026is=6b2ae0b3\u0026hm=280e3679821b38c9462aab36e4cd05afb1acb81f60757226c9b8aba19a3777d6\u0026",
+    "discord_message_id": "1585034812270444558",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:42:31.6999904Z"
+  },
+  {
     "app_id": "461244",
     "game_name": "Euro Truck Simulator 2 - Mighty Griffin Tuning Pack",
     "file_name": "461244.lua",
