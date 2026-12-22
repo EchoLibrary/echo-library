@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1209461",
+    "game_name": "Euro Truck Simulator 2 - HS-Schoch Tuning Pack",
+    "file_name": "1209461.lua",
+    "file_size_bytes": 283,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1209461/64daf507f79d6399a5ae5f4396084974f7ac2fd4/header.jpg?t=1783064393",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585033907643093113/1209461.lua?ex=6b2c315c\u0026is=6b2adfdc\u0026hm=a7d466a969f314aca5e3036de05ab759830537e5bd2b0ffbee2389478bd50b93\u0026",
+    "discord_message_id": "1585033907093512368",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:38:55.9847591Z"
+  },
+  {
     "app_id": "1209460",
     "game_name": "Euro Truck Simulator 2 - Iberia",
     "file_name": "1209460.lua",
