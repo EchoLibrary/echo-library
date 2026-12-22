@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3796250",
+    "game_name": "Hearts of Iron IV: Seaplane Tenders",
+    "file_name": "3796250.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3796250/8bf6e57879500d7653a5d3d8afa8b55e1e8c2eec/header.jpg?t=1781196040",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039691957411890/3796250.lua?ex=6b2c36bf\u0026is=6b2ae53f\u0026hm=3834edf2b6125fe266af6ff6128cb6b5da5d4b26f7ede27f4aa28b59bd20c2ac\u0026",
+    "discord_message_id": "1585039691894362204",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:01:54.6463687Z"
+  },
+  {
     "app_id": "3757310",
     "game_name": "Focus Pack - Hearts of Iron IV: Peace For Our Time",
     "file_name": "3757310.lua",
