@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "461242",
+    "game_name": "Euro Truck Simulator 2 - Window Flags",
+    "file_name": "461242.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/461242/42a485729578edf0b2781e54e1ac1720dc4a62b3/header.jpg?t=1784269629",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034768850886738/461242.lua?ex=6b2c3229\u0026is=6b2ae0a9\u0026hm=c5ba5fd4be6bc0683edf07750b44964057c22453fa7013f581443beb9f185566\u0026",
+    "discord_message_id": "1585034768792289403",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:42:20.6698453Z"
+  },
+  {
     "app_id": "461241",
     "game_name": "Euro Truck Simulator 2 - Spanish Paint Jobs Pack",
     "file_name": "461241.lua",
