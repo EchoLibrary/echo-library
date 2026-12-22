@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "214991",
+    "game_name": "Hearts of Iron III: Axis Minors Vehicle Pack",
+    "file_name": "214991.lua",
+    "file_size_bytes": 279,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214991/header.jpg?t=1589808274",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039396216766596/214991.lua?ex=6b2c3678\u0026is=6b2ae4f8\u0026hm=0bcd00426804be5e196c8e75bc8d4245385776f6760a51471c0da36f0050d98f\u0026",
+    "discord_message_id": "1585039396514697377",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:00:45.7078706Z"
+  },
+  {
     "app_id": "214990",
     "game_name": "Hearts of Iron III: Italian Vehicle Pack",
     "file_name": "214990.lua",
