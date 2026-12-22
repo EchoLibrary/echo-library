@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2671080",
+    "game_name": "Crusader Kings III: Wandering Nobles",
+    "file_name": "2671080.lua",
+    "file_size_bytes": 273,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2671080/header.jpg?t=1761671647",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020855539204267/2671080.lua?ex=6b2c2534\u0026is=6b2ad3b4\u0026hm=308adb5c03534ef8603ce1508bd6ee94709e790e8665bd952482c241a0bbe230\u0026",
+    "discord_message_id": "1585020855459778755",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:47:05.2029872Z"
+  },
+  {
     "app_id": "2671070",
     "game_name": "Crusader Kings III: Roads to Power",
     "file_name": "2671070.lua",
