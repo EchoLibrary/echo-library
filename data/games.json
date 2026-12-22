@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2910160",
+    "game_name": "American Truck Simulator - Sports Paint Jobs Pack",
+    "file_name": "2910160.lua",
+    "file_size_bytes": 286,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2910160/af2b24522d80e3a6375c328fb70001672014457d/header.jpg?t=1754911386",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018143674474749/2910160.lua?ex=6b2c22ad\u0026is=6b2ad12d\u0026hm=45a12d2339584bf7b5c6d26c47f3869a8b21207a70b64c47b951d08f686a3834\u0026",
+    "discord_message_id": "1585018144014209024",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:36:18.1875691Z"
+  },
+  {
     "app_id": "2730870",
     "game_name": "American Truck Simulator - Missouri",
     "file_name": "2730870.lua",
