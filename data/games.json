@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "304140",
+    "game_name": "Euro Truck Simulator 2 - Brazilian Paint Jobs Pack",
+    "file_name": "304140.lua",
+    "file_size_bytes": 285,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304140/2c1ba81c1c6c3830e2c49312e884871bab931548/header.jpg?t=1757507775",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034346203709582/304140.lua?ex=6b2c31c4\u0026is=6b2ae044\u0026hm=a7cd2a6efa827ec0f7289e601033e0d33422b9079bf50d1b52c5f20bb68d0b42\u0026",
+    "discord_message_id": "1585034346153115700",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:40.0789321Z"
+  },
+  {
     "app_id": "304020",
     "game_name": "Euro Truck Simulator 2 - Polish Paint Jobs Pack",
     "file_name": "304020.lua",
