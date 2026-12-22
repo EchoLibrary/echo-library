@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4348660",
+    "game_name": "American Truck Simulator - Bobcat Cargo Pack",
+    "file_name": "4348660.lua",
+    "file_size_bytes": 281,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348660/c871021cdff39432cc7fca61cd6d8aacab967853/header.jpg?t=1783078009",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018399933726921/4348660.lua?ex=6b2c22ea\u0026is=6b2ad16a\u0026hm=e743c3b49db782e32b765fb312eef8dc3295b8f942e8c6f317b77390e970e5c1\u0026",
+    "discord_message_id": "1585018400080404481",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:37:19.7334249Z"
+  },
+  {
     "app_id": "432710",
     "game_name": "American Truck Simulator - Steampunk Paint Jobs Pack",
     "file_name": "432710.lua",
