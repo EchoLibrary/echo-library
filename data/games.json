@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1116310",
+    "game_name": "American Truck Simulator - Space Paint Jobs Pack",
+    "file_name": "1116310.lua",
+    "file_size_bytes": 285,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116310/63ae65af5be2706e6a888a8749a15310e4569418/header.jpg?t=1754920571",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585017787183796234/1116310.lua?ex=6b2c2258\u0026is=6b2ad0d8\u0026hm=805a5734f6a7950c98d5d22cfc8629c633b0af3ec0e5a1636f67f0100d4e4810\u0026",
+    "discord_message_id": "1585017787103973448",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:34:52.6551354Z"
+  },
+  {
     "app_id": "1104880",
     "game_name": "American Truck Simulator - Utah",
     "file_name": "1104880.lua",
