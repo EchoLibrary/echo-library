@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3486960",
+    "game_name": "American Truck Simulator - Illinois",
+    "file_name": "3486960.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3486960/b18561ea32db4249bc177aa8c7f1ab77c6f82334/header.jpg?t=1795011993",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018217619792042/3486960.lua?ex=6b2c22bf\u0026is=6b2ad13f\u0026hm=715ba7812c0efa7d159bacebf9710a4b6a2e3d0870d80d34d6231c822ee54974\u0026",
+    "discord_message_id": "1585018217502474454",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:36:36.3138678Z"
+  },
+  {
     "app_id": "3025440",
     "game_name": "American Truck Simulator - Iowa",
     "file_name": "3025440.lua",
