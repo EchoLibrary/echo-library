@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2695150",
+    "game_name": "Country Pack - Hearts of Iron IV: Trial of Allegiance",
+    "file_name": "2695150.lua",
+    "file_size_bytes": 290,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2695150/header.jpg?t=1773764168",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039543596490944/2695150.lua?ex=6b2c369b\u0026is=6b2ae51b\u0026hm=f6538132d6b955f3a5ae71ffea1ec98477665a06e8b3af8f69bd8304fe755213\u0026",
+    "discord_message_id": "1585039543499886795",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:01:19.2905629Z"
+  },
+  {
     "app_id": "25962",
     "game_name": "Hearts of Iron III DLC: German II Spritepack",
     "file_name": "25962.lua",
