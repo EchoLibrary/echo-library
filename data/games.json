@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235763",
+    "game_name": "The Sims\u2122 4 Kids Room Stuff",
+    "file_name": "1235763.lua",
+    "file_size_bytes": 2446,
+    "size_text": "2\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235763/4c44ba38db309b2a8309d2cf5e39d13e800510d5/header.jpg?t=1765989689",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042453101158544/1235763.lua?ex=6b2c3951\u0026is=6b2ae7d1\u0026hm=a06eafa7a142f126185478fba7c8d2a2a1867370458c374b36c911a3b0e6fdda\u0026",
+    "discord_message_id": "1585042453369589770",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:12:53.4300852Z"
+  },
+  {
     "app_id": "1235762",
     "game_name": "The Sims\u2122 4 Toddler Stuff",
     "file_name": "1235762.lua",
