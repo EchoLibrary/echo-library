@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235741",
+    "game_name": "The Sims\u2122 4 Outdoor Retreat",
+    "file_name": "1235741.lua",
+    "file_size_bytes": 3259,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235741/header.jpg?t=1757964370",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042125916078170/1235741.lua?ex=6b2c3903\u0026is=6b2ae783\u0026hm=1807f8a7a55d1bf6655e1bc5898774a0abb26166135153997ba5bab1fafeed93\u0026",
+    "discord_message_id": "1585042125786185921",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:11:35.1442198Z"
+  },
+  {
     "app_id": "1235740",
     "game_name": "The Sims\u2122 4 Spa Day Game Pack",
     "file_name": "1235740.lua",
