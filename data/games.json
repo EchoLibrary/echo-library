@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "558244",
+    "game_name": "Euro Truck Simulator 2 - Italia",
+    "file_name": "558244.lua",
+    "file_size_bytes": 266,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558244/81e219d061a698d9195fd54f12490fd39d667c52/header.jpg?t=1753961929",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585035038712664144/558244.lua?ex=6b2c3269\u0026is=6b2ae0e9\u0026hm=b3d57e6968ea63d52a38d181ec3dc09ababc90f00b49172bf5eb6b648f2f5c67\u0026",
+    "discord_message_id": "1585035039014518804",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:43:25.5170334Z"
+  },
+  {
     "app_id": "558243",
     "game_name": "Euro Truck Simulator 2 - Valentine\u0027s Paint Jobs Pack",
     "file_name": "558243.lua",
