@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "388473",
+    "game_name": null,
+    "file_name": "388473.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/388473/header.jpg",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034630392848504/388473.lua?ex=6b2c3208\u0026is=6b2ae088\u0026hm=29310a3e247c31f94cc09bb011de179d898c0ef4a0c171b333fcf66cb4b84ca5\u0026",
+    "discord_message_id": "1585034630325731500",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:41:48.2964801Z"
+  },
+  {
     "app_id": "388472",
     "game_name": "Euro Truck Simulator 2 - Japanese Paint Jobs Pack",
     "file_name": "388472.lua",
