@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1621470",
+    "game_name": "The Sims\u2122 4 Industrial Loft Kit",
+    "file_name": "1621470.lua",
+    "file_size_bytes": 2157,
+    "size_text": "2\u066B1 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621470/header.jpg?t=1776704384",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042773633929256/1621470.lua?ex=6b2c399d\u0026is=6b2ae81d\u0026hm=e4fea049f2e94b39ce1f0ef5de7675bc0e83e683d90418bf7dfefc982cfff166\u0026",
+    "discord_message_id": "1585042774317732022",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:14:10.2328039Z"
+  },
+  {
     "app_id": "1621460",
     "game_name": "The Sims\u2122 4 My Wedding Stories Game Pack",
     "file_name": "1621460.lua",
