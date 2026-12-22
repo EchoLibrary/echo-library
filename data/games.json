@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "297790",
+    "game_name": "Euro Truck Simulator 2 - Metallic Paint Jobs Pack",
+    "file_name": "297790.lua",
+    "file_size_bytes": 284,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/297790/2c18e6b92a0510a9489b08c741eb3154441d3680/header.jpg?t=1754032499",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034221301538876/297790.lua?ex=6b2c31a6\u0026is=6b2ae026\u0026hm=58c69194279696fd72d6db48e3bb36553c5365fd9e6b6b65826d2acb6010de45\u0026",
+    "discord_message_id": "1585034221255397408",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:10.3752985Z"
+  },
+  {
     "app_id": "292320",
     "game_name": "Euro Truck Simulator 2 - Force of Nature Paint Jobs Pack",
     "file_name": "292320.lua",
