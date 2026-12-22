@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "318510",
+    "game_name": "Euro Truck Simulator 2 - French Paint Jobs Pack",
+    "file_name": "318510.lua",
+    "file_size_bytes": 282,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/318510/73c32598be67bfe75d55fd1ee158eaac496985e1/header.jpg?t=1757321828",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034461362397418/318510.lua?ex=6b2c31e0\u0026is=6b2ae060\u0026hm=e60317657a5ba3ef07a0f94f564accefd6b5dbc864da9be8808a5c41d048f96d\u0026",
+    "discord_message_id": "1585034461274312706",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:41:07.9953193Z"
+  },
+  {
     "app_id": "318500",
     "game_name": "Euro Truck Simulator 2 - German Paint Jobs Pack",
     "file_name": "318500.lua",
