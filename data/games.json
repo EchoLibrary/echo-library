@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3152780",
+    "game_name": "Expansion - Hearts of Iron IV: G\u00F6tterd\u00E4mmerung",
+    "file_name": "3152780.lua",
+    "file_size_bytes": 285,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3152780/header.jpg?t=1773763370",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039601125298196/3152780.lua?ex=6b2c36a9\u0026is=6b2ae529\u0026hm=66ab3af6b10fe91c7d46af14ba26c29da67bb5b93c3330a2be534daadfe910d8\u0026",
+    "discord_message_id": "1585039601045602456",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:01:32.9705190Z"
+  },
+  {
     "app_id": "2981720",
     "game_name": "Hearts of Iron IV: Content Creator Pack - Soviet Union 2D Art",
     "file_name": "2981720.lua",
