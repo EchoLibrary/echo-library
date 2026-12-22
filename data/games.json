@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3008670",
+    "game_name": "Poppy Playtime - Chapter 4",
+    "file_name": "3008670.lua",
+    "file_size_bytes": 516,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008670/header.jpg?t=1789515283",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585016464103182431/3008670.lua?ex=6b2c211d\u0026is=6b2acf9d\u0026hm=00e18eb12cc27aa5e985741d9f55f2b6fe4127c2b697feb96041c67e6ec8c961\u0026",
+    "discord_message_id": "1585016463972901057",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:29:37.9848289Z"
+  },
+  {
     "app_id": "1817490",
     "game_name": "Poppy Playtime - Chapter 2",
     "file_name": "1817490.lua",
