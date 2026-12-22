@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "42902",
+    "game_name": "Hearts of Iron III Semper Fi: Dies Irae G\u00F6tterd\u00E4mmerung",
+    "file_name": "42902.lua",
+    "file_size_bytes": 288,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42902/header.jpg?t=1589811979",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039782327623680/42902.lua?ex=6b2c36d4\u0026is=6b2ae554\u0026hm=1ecacdf9587dd7849d7443b53e832f9d973e76d74db86397c971522dc1fb020a\u0026",
+    "discord_message_id": "1585039782596313199",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:02:16.3034089Z"
+  },
+  {
     "app_id": "42901",
     "game_name": null,
     "file_name": "42901.lua",
