@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3034950",
+    "game_name": "Euro Truck Simulator 2 - K\u00E4ssbohrer Trailer Pack",
+    "file_name": "3034950.lua",
+    "file_size_bytes": 286,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034950/c54bc9e52b6fb2050c7f98e288e4a5a3dbbd24dd/header.jpg?t=1753957896",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034311965610062/3034950.lua?ex=6b2c31bc\u0026is=6b2ae03c\u0026hm=ad6a6696c506ec33aa3132994b8274b504d3ab224269b856d024061e0fcef6ac\u0026",
+    "discord_message_id": "1585034316910698708",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:33.2462641Z"
+  },
+  {
     "app_id": "3034940",
     "game_name": "Euro Truck Simulator 2 - K\u00F6gel Trailer Pack",
     "file_name": "3034940.lua",
