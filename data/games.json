@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2926440",
+    "game_name": "American Truck Simulator - JCB Equipment Pack",
+    "file_name": "2926440.lua",
+    "file_size_bytes": 282,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2926440/e0f1336f726703677ff1085a0c2e572bed378ae8/header.jpg?t=1754033542",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018161525424272/2926440.lua?ex=6b2c22b1\u0026is=6b2ad131\u0026hm=0ccdaf39703321cf21242ac4a8bf50d1ba8e9785951b707027f6deab1d577c08\u0026",
+    "discord_message_id": "1585018161739071658",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:36:22.4568782Z"
+  },
+  {
     "app_id": "2910160",
     "game_name": "American Truck Simulator - Sports Paint Jobs Pack",
     "file_name": "2910160.lua",
