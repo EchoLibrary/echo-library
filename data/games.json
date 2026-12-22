@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2311930",
+    "game_name": "Crusader Kings III: Elegance of the Empire",
+    "file_name": "2311930.lua",
+    "file_size_bytes": 279,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2311930/header.jpg?t=1776775522",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020702246051870/2311930.lua?ex=6b2c250f\u0026is=6b2ad38f\u0026hm=b1fc35778da7c0eaf653c12a341d2699da52b2a08076151ee22108fa8ff9f4c1\u0026",
+    "discord_message_id": "1585020702464020582",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:46:28.6529838Z"
+  },
+  {
     "app_id": "2311920",
     "game_name": "Crusader Kings III: Tours \u0026 Tournaments",
     "file_name": "2311920.lua",
