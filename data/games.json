@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "461800",
+    "game_name": "Music - Hearts of Iron IV: Sabaton Soundtrack",
+    "file_name": "461800.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/461800/header.jpg?t=1773764809",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039901089599709/461800.lua?ex=6b2c36f1\u0026is=6b2ae571\u0026hm=8dd0f175c9989255a948e6cad2853ab8c11e5e8e9c04b3cdd7e8e665ff96b378\u0026",
+    "discord_message_id": "1585039901315965162",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:02:44.4862564Z"
+  },
+  {
     "app_id": "460610",
     "game_name": null,
     "file_name": "460610.lua",
