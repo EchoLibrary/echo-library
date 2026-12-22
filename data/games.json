@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3793200",
+    "game_name": "American Truck Simulator - Road Trip: Ford",
+    "file_name": "3793200.lua",
+    "file_size_bytes": 279,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3793200/34910ebced5a5287ea399dc193f49e5f5994352e/header.jpg?t=1794233532",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018268861734943/3793200.lua?ex=6b2c22cb\u0026is=6b2ad14b\u0026hm=9b104a5df8b4794959a13e68caae11ffc3f72739e82c71128cfdc64523852bb1\u0026",
+    "discord_message_id": "1585018269025304590",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:36:48.1611390Z"
+  },
+  {
     "app_id": "3793190",
     "game_name": "American Truck Simulator - Road Trip: RAM \u0026 Dodge",
     "file_name": "3793190.lua",
