@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2579670",
+    "game_name": "Euro Truck Simulator 2 - Modern Lines Paint Jobs Pack",
+    "file_name": "2579670.lua",
+    "file_size_bytes": 290,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2579670/649dbcc1e6b61c00e7eeccebcd662793590ee57f/header.jpg?t=1753958796",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034102220791910/2579670.lua?ex=6b2c318a\u0026is=6b2ae00a\u0026hm=ad464bf6b3dcb999a4af31e2e2440170dc977b08c46c2f609d06aa34f656239d\u0026",
+    "discord_message_id": "1585034102485160119",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:41.9253266Z"
+  },
+  {
     "app_id": "2569750",
     "game_name": "Euro Truck Simulator 2 - TIRSAN Trailer Pack",
     "file_name": "2569750.lua",
