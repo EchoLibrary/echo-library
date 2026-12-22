@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "304213",
+    "game_name": "Euro Truck Simulator 2 - Canadian Paint Jobs Pack",
+    "file_name": "304213.lua",
+    "file_size_bytes": 284,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304213/7925d6350ae562f7fe369dee3103dd15d3f8e5a8/header.jpg?t=1754032004",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034404596809891/304213.lua?ex=6b2c31d2\u0026is=6b2ae052\u0026hm=0a3b91f0218a9fc8e939dd375ec4e78ce81b9031cdf51088980a67d829ece634\u0026",
+    "discord_message_id": "1585034404441358378",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:54.1878722Z"
+  },
+  {
     "app_id": "304212",
     "game_name": "Euro Truck Simulator 2 - Scandinavia",
     "file_name": "304212.lua",
