@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1880660",
+    "game_name": null,
+    "file_name": "1880660.lua",
+    "file_size_bytes": 288,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1880660/header.jpg",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039155761520802/1880660.lua?ex=6b2c363f\u0026is=6b2ae4bf\u0026hm=8708e786f97684b74f6f07c2e35c195888fdc55f478365a390a641057d35ce94\u0026",
+    "discord_message_id": "1585039157900738743",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:59:53.4824547Z"
+  },
+  {
     "app_id": "1880650",
     "game_name": "Expansion - Hearts of Iron IV: By Blood Alone",
     "file_name": "1880650.lua",
