@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1918370",
+    "game_name": "Euro Truck Simulator 2 - Ukrainian Paint Jobs Pack",
+    "file_name": "1918370.lua",
+    "file_size_bytes": 287,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1918370/12fcd58b9c81ace97bff90cfb6d1dab00e51bcaa/header.jpg?t=1764570356",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585033984943980767/1918370.lua?ex=6b2c316e\u0026is=6b2adfee\u0026hm=51c739cc7b8b059a498034b2167bc7cf95ffabf9b831ebc079aee47d71d9cfe2\u0026",
+    "discord_message_id": "1585033984860233974",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:13.8455066Z"
+  },
+  {
     "app_id": "1704460",
     "game_name": "Euro Truck Simulator 2 - Volvo Construction Equipment",
     "file_name": "1704460.lua",
