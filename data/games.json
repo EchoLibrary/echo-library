@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4111260",
+    "game_name": "Dread Neighbor",
+    "file_name": "4111260.lua",
+    "file_size_bytes": 626,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4111260/84a64fa6dc33458da3a3cdff74d1f140dd3f9896/header.jpg?t=1785252878",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585021822309638225/4111260.lua?ex=6b2c261a\u0026is=6b2ad49a\u0026hm=df1fba887e9b871b0a70083a1f5bc06da275a877af8aea101ff1a4aae0a8d0e9\u0026",
+    "discord_message_id": "1585021822133608558",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:50:55.3631193Z"
+  },
+  {
     "app_id": "3919190",
     "game_name": "Obey the Voice\u2122",
     "file_name": "3919190.lua",
