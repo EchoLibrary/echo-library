@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "558241",
+    "game_name": "Euro Truck Simulator 2 - Romanian Paint Jobs Pack",
+    "file_name": "558241.lua",
+    "file_size_bytes": 284,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558241/4821b8cc7782f771fa34ae1f10656a30cfe8be6f/header.jpg?t=1785321317",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034984610336778/558241.lua?ex=6b2c325c\u0026is=6b2ae0dc\u0026hm=f51b910a7b1150f4f693f50f32616aea0284b148808422ca7b1e2172547f42f9\u0026",
+    "discord_message_id": "1585034984941691031",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:43:12.7331930Z"
+  },
+  {
     "app_id": "558240",
     "game_name": "Euro Truck Simulator 2 - Dragon Truck Design Pack",
     "file_name": "558240.lua",
