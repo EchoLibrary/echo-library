@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2958130",
+    "game_name": "Jurassic World Evolution 3",
+    "file_name": "2958130.lua",
+    "file_size_bytes": 1067,
+    "size_text": "1\u066B0 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/df39f8c59232633e8e01ab63313b095402bdd0d5/header.jpg?t=1796728966",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585013761683628072/2958130.lua?ex=6b2c1e98\u0026is=6b2acd18\u0026hm=05b722c3719b8e5242cf56bdb79c1dfb8dbc0fa4bbbf1e6f25c952707da0f51e\u0026",
+    "discord_message_id": "1585013762266505246",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:18:52.8465911Z"
+  },
+  {
     "app_id": "952070",
     "game_name": "RESIDENT EVIL RESISTANCE",
     "file_name": "952070.lua",
