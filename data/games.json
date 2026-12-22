@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1368570",
+    "game_name": "The Sims\u2122 4 Nifty Knitting Stuff Pack",
+    "file_name": "1368570.lua",
+    "file_size_bytes": 2755,
+    "size_text": "2\u066B7 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368570/header.jpg?t=1758753163",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042583267049612/1368570.lua?ex=6b2c3970\u0026is=6b2ae7f0\u0026hm=65bc0b3c2e7c91462b516b14291d7705ed88cca0b3e0e28756f79d3c5760a2e1\u0026",
+    "discord_message_id": "1585042583493812234",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:13:24.4662444Z"
+  },
+  {
     "app_id": "1301021",
     "game_name": "The Sims\u2122 4 Star Wars\u2122: Journey to Batuu Game Pack",
     "file_name": "1301021.lua",
