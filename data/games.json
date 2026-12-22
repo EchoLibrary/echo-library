@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "684630",
+    "game_name": "American Truck Simulator - New Mexico",
+    "file_name": "684630.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/684630/2a96b1a50d83e8fd95ebc61756841717887b0b25/header.jpg?t=1794845469",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018546742759664/684630.lua?ex=6b2c230d\u0026is=6b2ad18d\u0026hm=e4a75c5f5451df0c3fc60db37b514f9c6713aa1ddb2f7d97ede0177a0db15031\u0026",
+    "discord_message_id": "1585018546650480672",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:37:54.2543779Z"
+  },
+  {
     "app_id": "620610",
     "game_name": "American Truck Simulator - Heavy Cargo Pack",
     "file_name": "620610.lua",
