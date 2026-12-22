@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2675870",
+    "game_name": "American Truck Simulator - Michelin Fan Pack",
+    "file_name": "2675870.lua",
+    "file_size_bytes": 281,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2675870/dad3b63d096a89978424173531bfac17e7df873b/header.jpg?t=1754042692",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018107615907900/2675870.lua?ex=6b2c22a5\u0026is=6b2ad125\u0026hm=b49898719694eaffe0fedb87ac7970bf0dfe125855857bb3793e2533dc158bf8\u0026",
+    "discord_message_id": "1585018107527958561",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:36:10.0418293Z"
+  },
+  {
     "app_id": "2638630",
     "game_name": "American Truck Simulator - Farm Machinery",
     "file_name": "2638630.lua",
