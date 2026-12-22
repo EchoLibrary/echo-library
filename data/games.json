@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235740",
+    "game_name": "The Sims\u2122 4 Spa Day Game Pack",
+    "file_name": "1235740.lua",
+    "file_size_bytes": 3245,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235740/header.jpg?t=1757964370",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042110128726046/1235740.lua?ex=6b2c38ff\u0026is=6b2ae77f\u0026hm=619ef20b64e31b1cb42d6edd141fe9cc370204e174b9bf4489e2f8c925f1bb42\u0026",
+    "discord_message_id": "1585042110397030574",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:11:32.0832824Z"
+  },
+  {
     "app_id": "1235734",
     "game_name": "The Sims\u2122 4 Get To Work",
     "file_name": "1235734.lua",
