@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "863550",
+    "game_name": "HITMAN\u2122 2",
+    "file_name": "863550.lua",
+    "file_size_bytes": 6136,
+    "size_text": "6\u066B0 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/863550/header.jpg?t=1674755762",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585028708752822332/863550.lua?ex=6b2c2c84\u0026is=6b2adb04\u0026hm=57da158af038ecc2ba8d786acf1787ebbd97a9ef81488678fffa4e22ae46a28e\u0026",
+    "discord_message_id": "1585028708840767520",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:18:18.6466640Z"
+  },
+  {
     "app_id": "841370",
     "game_name": "NBA 2K19",
     "file_name": "841370.lua",
