@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3472040",
+    "game_name": "NBA 2K26",
+    "file_name": "3472040.lua",
+    "file_size_bytes": 3560,
+    "size_text": "3\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3472040/f7e126add75c3b09779b44cd349be93d31b0a80b/header.jpg?t=1797464813",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585049950536999082/3472040.lua?ex=6b2c404d\u0026is=6b2aeecd\u0026hm=ac29ce9ced030fc5d4c5fa3cc860d773e4c3b8c492f575c2c597a600f9d39e02\u0026",
+    "discord_message_id": "1585049950381678696",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:42:40.8204729Z"
+  },
+  {
     "app_id": "3230400",
     "game_name": "EA SPORTS\u2122 Madden NFL 26",
     "file_name": "3230400.lua",
