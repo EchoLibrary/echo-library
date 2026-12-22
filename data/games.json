@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1117140",
+    "game_name": "Euro Truck Simulator 2 - Goodyear Tyres Pack",
+    "file_name": "1117140.lua",
+    "file_size_bytes": 281,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1117140/a7833a760940022919381235337688e79abbed60/header.jpg?t=1755522025",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585033864403747039/1117140.lua?ex=6b2c3151\u0026is=6b2adfd1\u0026hm=6cc9f44808022c93d626cb7c910257dbca5ea2ef2eb32762a0e36b195cb7f233\u0026",
+    "discord_message_id": "1585033864349487186",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:38:45.2076794Z"
+  },
+  {
     "app_id": "1068290",
     "game_name": "Euro Truck Simulator 2 - Pink Ribbon Charity Pack",
     "file_name": "1068290.lua",
