@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1368572",
+    "game_name": "The Sims\u2122 4 Snowy Escape Expansion Pack",
+    "file_name": "1368572.lua",
+    "file_size_bytes": 3303,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368572/header.jpg?t=1775760910",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042615164739755/1368572.lua?ex=6b2c3978\u0026is=6b2ae7f8\u0026hm=c9968f5e313de5eb9e6898f7f8ab02071cc52b0e962c234a85ad063a26eb3443\u0026",
+    "discord_message_id": "1585042614955016328",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:13:33.4500178Z"
+  },
+  {
     "app_id": "1368571",
     "game_name": "The Sims\u2122 4 Paranormal Stuff Pack",
     "file_name": "1368571.lua",
