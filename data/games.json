@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3152820",
+    "game_name": "Expansion pass 1 Bonus - Hearts of Iron IV: Supporter Pack",
+    "file_name": "3152820.lua",
+    "file_size_bytes": 295,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3152820/header.jpg?t=1747327013",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039645136130188/3152820.lua?ex=6b2c36b4\u0026is=6b2ae534\u0026hm=54243c0eca7fe607dd5ddc42ba052821e3d8a8c81504196814228010969cb5a0\u0026",
+    "discord_message_id": "1585039645501169668",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:01:43.8977413Z"
+  },
+  {
     "app_id": "3152800",
     "game_name": "Cosmetic Pack - Hearts of Iron IV: Prototype Vehicles",
     "file_name": "3152800.lua",
