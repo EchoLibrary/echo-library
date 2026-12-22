@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "461249",
+    "game_name": "Euro Truck Simulator 2 - XF Tuning Pack",
+    "file_name": "461249.lua",
+    "file_size_bytes": 274,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/461249/8092147bd68cbd56e2749a597e370ec719da6897/header.jpg?t=1784270246",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034880637730877/461249.lua?ex=6b2c3244\u0026is=6b2ae0c4\u0026hm=f1bf304c726dba22db8e7f1df4832331b073aa23e1a1bc2b974f231bbd43a352\u0026",
+    "discord_message_id": "1585034880868290652",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:42:47.7427175Z"
+  },
+  {
     "app_id": "461248",
     "game_name": "Euro Truck Simulator 2 - Pirate Paint Jobs Pack",
     "file_name": "461248.lua",
