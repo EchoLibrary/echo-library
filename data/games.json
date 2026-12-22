@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "800370",
+    "game_name": "American Truck Simulator - Oregon",
+    "file_name": "800370.lua",
+    "file_size_bytes": 268,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800370/55226a12a27a04a8051d359ba939f82a8f64cc5c/header.jpg?t=1754045672",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018564518223944/800370.lua?ex=6b2c2312\u0026is=6b2ad192\u0026hm=55ad984ea891149cd6879981d08782f0cbbb812f8120740c49d4c08332a6bba3\u0026",
+    "discord_message_id": "1585018564736196678",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:37:58.7382651Z"
+  },
+  {
     "app_id": "684630",
     "game_name": "American Truck Simulator - New Mexico",
     "file_name": "684630.lua",
