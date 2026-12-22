@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "980590",
+    "game_name": "Euro Truck Simulator 2 - Estonian Paint Jobs Pack",
+    "file_name": "980590.lua",
+    "file_size_bytes": 284,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/980590/9cfcf1407864951d4b15d3f8afbce346c0b8cea2/header.jpg?t=1753961399",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585035149907722453/980590.lua?ex=6b2c3284\u0026is=6b2ae104\u0026hm=11c033cf5738aecb7e69a005520ad1497ff83dff4158c58a58657373aac36fc6\u0026",
+    "discord_message_id": "1585035149832233072",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:43:51.9632619Z"
+  },
+  {
     "app_id": "933610",
     "game_name": "Euro Truck Simulator 2 - Krone Trailer Pack",
     "file_name": "933610.lua",
