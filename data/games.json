@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "761821",
+    "game_name": "Far Cry\u00AE 5 - Hours of Darkness",
+    "file_name": "761821.lua",
+    "file_size_bytes": 304,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761821/header.jpg?t=1793372266",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585044004779724870/761821.lua?ex=6b2c3ac3\u0026is=6b2ae943\u0026hm=c6f2443665feae997c18703c564d625fa5b58ec44bc91e52e97799045e36afd3\u0026",
+    "discord_message_id": "1585044004670541866",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:19:03.0976210Z"
+  },
+  {
     "app_id": "761820",
     "game_name": "Far Cry\u00AE 5 - Lost On Mars",
     "file_name": "761820.lua",
