@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "761820",
+    "game_name": "Far Cry\u00AE 5 - Lost On Mars",
+    "file_name": "761820.lua",
+    "file_size_bytes": 300,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761820/header.jpg?t=1793372216",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585043986651816026/761820.lua?ex=6b2c3abf\u0026is=6b2ae93f\u0026hm=794ade7bff772670d3debee63bf7134b9020fc465192a17474c2e40f7d5d098e\u0026",
+    "discord_message_id": "1585043986546950390",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:18:59.3978229Z"
+  },
+  {
     "app_id": "324344",
     "game_name": "Far Cry\u00AE 4 Valley of the Yetis",
     "file_name": "324344.lua",
