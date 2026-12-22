@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3354660",
+    "game_name": "Beat Saber - Metallica - \u0022Nothing Else Matters\u0022",
+    "file_name": "3354660.lua",
+    "file_size_bytes": 539,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354660/header.jpg?t=1790251942",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053327777861642/3354660.lua?ex=6b2c4372\u0026is=6b2af1f2\u0026hm=b89c3b99e4fec5367af79ffb567a8a92aa58d4a3f2c3196161d4d1cfd14ccc36\u0026",
+    "discord_message_id": "1585053327710879766",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:56:06.3332005Z"
+  },
+  {
     "app_id": "3354630",
     "game_name": "Beat Saber - Metallica - \u0022Master of Puppets\u0022",
     "file_name": "3354630.lua",
