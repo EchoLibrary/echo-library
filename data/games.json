@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2474710",
+    "game_name": "Paint the Town Red VR",
+    "file_name": "2474710.lua",
+    "file_size_bytes": 258,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2474710/header.jpg?t=1710643106",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585035395991736320/2474710.lua?ex=6b2c32be\u0026is=6b2ae13e\u0026hm=67da32b5037e65e7f9a78c2fa7305be28ea182850d8d41f9fc403cb69de09973\u0026",
+    "discord_message_id": "1585035397413736448",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:44:51.5418840Z"
+  },
+  {
     "app_id": "980592",
     "game_name": "Euro Truck Simulator 2 - Lithuanian Paint Jobs Pack",
     "file_name": "980592.lua",
