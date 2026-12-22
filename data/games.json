@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "980592",
+    "game_name": "Euro Truck Simulator 2 - Lithuanian Paint Jobs Pack",
+    "file_name": "980592.lua",
+    "file_size_bytes": 286,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/980592/138afbd2bb47214ee6867f0b55103e2f6df0611d/header.jpg?t=1753961335",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585035186553495694/980592.lua?ex=6b2c328d\u0026is=6b2ae10d\u0026hm=22e8828cdcef931a19a8fe03bd1d1a7ed824734020b4d93731212d1542c0aeca\u0026",
+    "discord_message_id": "1585035186503024702",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:44:01.2669328Z"
+  },
+  {
     "app_id": "980591",
     "game_name": "Euro Truck Simulator 2 - Latvian Paint Jobs Pack",
     "file_name": "980591.lua",
