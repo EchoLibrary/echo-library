@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "266930",
+    "game_name": "Euro Truck Simulator 2 - Ice Cold Paint Jobs Pack",
+    "file_name": "266930.lua",
+    "file_size_bytes": 284,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266930/5fa567d7f0da18c3d91d72907725daaa1ef22d69/header.jpg?t=1754483091",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034146038943784/266930.lua?ex=6b2c3194\u0026is=6b2ae014\u0026hm=e1b66ff48a3d0be506d9d5566d912d5870fbc9491f92ba6596414fe3c908868c\u0026",
+    "discord_message_id": "1585034146189803612",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:53.1876771Z"
+  },
+  {
     "app_id": "2604420",
     "game_name": "Euro Truck Simulator 2 - Greece",
     "file_name": "2604420.lua",
