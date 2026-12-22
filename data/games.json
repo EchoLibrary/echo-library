@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1784890",
+    "game_name": "American Truck Simulator - Retrowave Paint Jobs Pack",
+    "file_name": "1784890.lua",
+    "file_size_bytes": 289,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1784890/8d06b8acecdbdd5ed1421fc132d7fa113a1c78e8/header.jpg?t=1754919767",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585017939311075480/1784890.lua?ex=6b2c227c\u0026is=6b2ad0fc\u0026hm=8b12b046c4306ce318cd36dbecf9bcdf59cbefeaf281089bb30331e4bbd8173e\u0026",
+    "discord_message_id": "1585017939185377493",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:35:29.3177084Z"
+  },
+  {
     "app_id": "1662380",
     "game_name": "American Truck Simulator - Volvo Construction Equipment",
     "file_name": "1662380.lua",
