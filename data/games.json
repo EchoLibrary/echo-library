@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2833100",
+    "game_name": "Euro Truck Simulator 2 - Schmitz Cargobull Trailer Pack",
+    "file_name": "2833100.lua",
+    "file_size_bytes": 292,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2833100/45e4b1ba231c768045a81c9516747fb870d4dd34/header.jpg?t=1781182251",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034190943035543/2833100.lua?ex=6b2c319f\u0026is=6b2ae01f\u0026hm=82d6ee49afb03424376bd5f8fcd4802c0b59f688cdab2d85f10b67aac4dd3d0a\u0026",
+    "discord_message_id": "1585034190867398758",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:03.3053144Z"
+  },
+  {
     "app_id": "2780810",
     "game_name": "Euro Truck Simulator 2 - Nordic Horizons",
     "file_name": "2780810.lua",
