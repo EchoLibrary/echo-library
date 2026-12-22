@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235722",
+    "game_name": "The Sims\u2122 4 Discover University",
+    "file_name": "1235722.lua",
+    "file_size_bytes": 3288,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235722/header.jpg?t=1757964370",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042021121265705/1235722.lua?ex=6b2c38ea\u0026is=6b2ae76a\u0026hm=722cdedc92e1dde014079df1a92d6c31a2af1b63cf4e58bf4d1e5398f5714d80\u0026",
+    "discord_message_id": "1585042021020606637",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:11:10.2579053Z"
+  },
+  {
     "app_id": "1235721",
     "game_name": "The Sims\u2122 4 Cats \u0026 Dogs",
     "file_name": "1235721.lua",
