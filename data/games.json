@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "520550",
+    "game_name": "American Truck Simulator - Steering Creations Pack",
+    "file_name": "520550.lua",
+    "file_size_bytes": 285,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/520550/3fbfb4af5dcf3f53f5ca8bb0a6f01903ab535c54/header.jpg?t=1754046177",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018439687217193/520550.lua?ex=6b2c22f4\u0026is=6b2ad174\u0026hm=1985e3f59b3ec7f0cc136e3d80e1428eaf9cf1bcaf09d841916b93a182c2486f\u0026",
+    "discord_message_id": "1585018440127750217",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:37:28.6603200Z"
+  },
+  {
     "app_id": "450550",
     "game_name": "American Truck Simulator - Wheel Tuning Pack",
     "file_name": "450550.lua",
