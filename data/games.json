@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3489700",
+    "game_name": "Stellar Blade\u2122",
+    "file_name": "3489700.lua",
+    "file_size_bytes": 1450,
+    "size_text": "1\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header.jpg?t=1776466244",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020107976081450/3489700.lua?ex=6b2c2481\u0026is=6b2ad301\u0026hm=8f1a96afad9078d12fbf808a0d738e667cfe24589269569d487eb21e33b3b227\u0026",
+    "discord_message_id": "1585020108206510100",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:44:06.5750269Z"
+  },
+  {
     "app_id": "3468650",
     "game_name": "Cricket 26 - The Official Game of the Ashes",
     "file_name": "3468650.lua",
