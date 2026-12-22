@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1317230",
+    "game_name": "Cosmetic Pack - Hearts of Iron IV: Allied Armor",
+    "file_name": "1317230.lua",
+    "file_size_bytes": 284,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1317230/header.jpg?t=1773764554",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585038972596387920/1317230.lua?ex=6b2c3613\u0026is=6b2ae493\u0026hm=7a35d9ddfdf556a84f65437feb35fa4f125d67d6a4909bc20dcbaef1c479c4f4\u0026",
+    "discord_message_id": "1585038973032730774",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:59:03.5234844Z"
+  },
+  {
     "app_id": "1158100",
     "game_name": "Expansion - Hearts of Iron IV: La R\u00E9sistance",
     "file_name": "1158100.lua",
