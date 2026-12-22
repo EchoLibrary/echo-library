@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1561770",
+    "game_name": "The Sims\u2122 4 Courtyard Oasis Kit",
+    "file_name": "1561770.lua",
+    "file_size_bytes": 2303,
+    "size_text": "2\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1561770/header.jpg?t=1776704366",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042742659260598/1561770.lua?ex=6b2c3996\u0026is=6b2ae816\u0026hm=f1908509185ae318597edea9fc52178242d00dfd144cd6f235ab47a79334f511\u0026",
+    "discord_message_id": "1585042742860320778",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:14:02.1533852Z"
+  },
+  {
     "app_id": "1458155",
     "game_name": "The Sims\u2122 4 Bust the Dust Kit",
     "file_name": "1458155.lua",
