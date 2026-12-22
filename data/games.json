@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "876980",
+    "game_name": "Euro Truck Simulator 2 - Portuguese Paint Jobs Pack",
+    "file_name": "876980.lua",
+    "file_size_bytes": 286,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/876980/3979b7be05169dc84852c61a6a4d196ab420c734/header.jpg?t=1791282072",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585035070329200670/876980.lua?ex=6b2c3271\u0026is=6b2ae0f1\u0026hm=ddc28a57c613ed6bbddc97065101a3a051243f5c1e01c8523090a8ed2c2b7145\u0026",
+    "discord_message_id": "1585035070081597563",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:43:32.9984271Z"
+  },
+  {
     "app_id": "558245",
     "game_name": "Euro Truck Simulator 2 - Special Transport",
     "file_name": "558245.lua",
