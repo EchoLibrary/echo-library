@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2543810",
+    "game_name": "American Truck Simulator - Nebraska",
+    "file_name": "2543810.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2543810/bc6eded799a48c71db809252e8de8283bce4c031/header.jpg?t=1794845428",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018058160869487/2543810.lua?ex=6b2c2299\u0026is=6b2ad119\u0026hm=cae488cd8b4283a4c0017d08841bf9f648e99232ba124db8159a90824293be3f\u0026",
+    "discord_message_id": "1585018058106216642",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:35:57.1168062Z"
+  },
+  {
     "app_id": "2386530",
     "game_name": "American Truck Simulator - W900 Tuning Pack",
     "file_name": "2386530.lua",
