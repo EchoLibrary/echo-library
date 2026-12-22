@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3354630",
+    "game_name": "Beat Saber - Metallica - \u0022Master of Puppets\u0022",
+    "file_name": "3354630.lua",
+    "file_size_bytes": 533,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354630/header.jpg?t=1790251973",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053309297889340/3354630.lua?ex=6b2c436d\u0026is=6b2af1ed\u0026hm=bfe8d522a488bcdaf1dcbc58970b62dd4cdce9f1a95627d7b33f99c63d0bc914\u0026",
+    "discord_message_id": "1585053309201424649",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:56:02.1854597Z"
+  },
+  {
     "app_id": "3354590",
     "game_name": "Beat Saber - Metallica - \u0022Lux \u00C6terna\u0022",
     "file_name": "3354590.lua",
