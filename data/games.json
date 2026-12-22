@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "42905",
+    "game_name": "Hearts of Iron III: Dies Irae Stars \u0026 Stripes Spritepack",
+    "file_name": "42905.lua",
+    "file_size_bytes": 270,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42905/header.jpg?t=1589811751",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039828494458941/42905.lua?ex=6b2c36df\u0026is=6b2ae55f\u0026hm=edbe7e84601b208eec22a36cb0b2eb8527a66d0fa53ecd10e87e7fc6704740b0\u0026",
+    "discord_message_id": "1585039828402180210",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:02:27.7600694Z"
+  },
+  {
     "app_id": "42904",
     "game_name": "Hearts of Iron III: Mega German Spritepack",
     "file_name": "42904.lua",
