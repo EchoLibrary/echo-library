@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "584141",
+    "game_name": "Music - Hearts of Iron IV: Sabaton Soundtrack Vol. 2",
+    "file_name": "584141.lua",
+    "file_size_bytes": 279,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584141/header.jpg?t=1773764860",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039964251619378/584141.lua?ex=6b2c3700\u0026is=6b2ae580\u0026hm=5c94c26dbbb7ef62867e67880f17efed0556d94c46c8a93e9d39ff7381cfb618\u0026",
+    "discord_message_id": "1585039964029325498",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:03:00.2248953Z"
+  },
+  {
     "app_id": "584140",
     "game_name": "Expansion - Hearts of Iron IV: Death or Dishonor",
     "file_name": "584140.lua",
