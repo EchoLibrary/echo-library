@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3315500",
+    "game_name": "Crusader Kings III: Crowns of the World",
+    "file_name": "3315500.lua",
+    "file_size_bytes": 276,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3315500/header.jpg?t=1765548004",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585020894059692163/3315500.lua?ex=6b2c253d\u0026is=6b2ad3bd\u0026hm=62f6b395f642af16ef9d289d047d2ca1cad06d052d23cb3a3bc9e487852e83c4\u0026",
+    "discord_message_id": "1585020893942521898",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:47:14.0472929Z"
+  },
+  {
     "app_id": "3275760",
     "game_name": "Crusader Kings III Creator Pack: West Slavic Attire",
     "file_name": "3275760.lua",
