@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "25960",
+    "game_name": "Hearts of Iron III: Soviet Infantry Pack DLC",
+    "file_name": "25960.lua",
+    "file_size_bytes": 279,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/25960/header.jpg?t=1589812496",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039506158129404/25960.lua?ex=6b2c3692\u0026is=6b2ae512\u0026hm=96caef2383e03f78b8f119a4870435cb7bcd20e2bda0b6d8888d44f4f3e7ed13\u0026",
+    "discord_message_id": "1585039506070053057",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:01:11.1270610Z"
+  },
+  {
     "app_id": "25899",
     "game_name": "Hearts of Iron III: Soviet Music Pack DLC",
     "file_name": "25899.lua",
