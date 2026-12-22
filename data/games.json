@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2980420",
+    "game_name": "Heatwave",
+    "file_name": "2980420.lua",
+    "file_size_bytes": 356,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2980420/cd1c89bf3a3f85abc97507745105c8169fa62a99/header.jpg?t=1764563607",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585026011429478460/2980420.lua?ex=6b2c2a01\u0026is=6b2ad881\u0026hm=eb54d37dff6ecca3c9ed402e226e4b6888c00327196c300c22e96818d6567c2a\u0026",
+    "discord_message_id": "1585026011366694966",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:07:34.3708797Z"
+  },
+  {
     "app_id": "2941500",
     "game_name": "FULL BET  - FIGHTING CASINO -",
     "file_name": "2941500.lua",
