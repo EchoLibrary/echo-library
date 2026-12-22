@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2981720",
+    "game_name": "Hearts of Iron IV: Content Creator Pack - Soviet Union 2D Art",
+    "file_name": "2981720.lua",
+    "file_size_bytes": 294,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981720/header.jpg?t=1773764952",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039581898608712/2981720.lua?ex=6b2c36a4\u0026is=6b2ae524\u0026hm=c16684b007fb2f3a2d93911a313dc814673cab0e4ae81137e0da09e89f06ebb7\u0026",
+    "discord_message_id": "1585039582154727444",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:01:29.5539784Z"
+  },
+  {
     "app_id": "2786480",
     "game_name": null,
     "file_name": "2786480.lua",
