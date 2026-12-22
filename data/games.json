@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2988580",
+    "game_name": "Yakuza 0 Director\u0027s Cut",
+    "file_name": "2988580.lua",
+    "file_size_bytes": 572,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/aaceda0f5c16fce191e63f7342d07323e86a1156/header.jpg?t=1797249668",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585049320720433367/2988580.lua?ex=6b2c3fb6\u0026is=6b2aee36\u0026hm=13811312ee289c8023fe4419f2e5e2c1986ea3f5e56a7f2c1d830460ff6482fb\u0026",
+    "discord_message_id": "1585049320498139315",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:40:10.4050007Z"
+  },
+  {
     "app_id": "4570720",
     "game_name": "DragonSword : Awakening",
     "file_name": "4570720.lua",
