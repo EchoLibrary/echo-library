@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "242050",
+    "game_name": "Assassin\u2019s Creed\u00AE IV Black Flag\u2122",
+    "file_name": "242050.lua",
+    "file_size_bytes": 3161,
+    "size_text": "3\u066B1 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg?t=1777052740",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585012914857975901/242050.lua?ex=6b2c1dcf\u0026is=6b2acc4f\u0026hm=a0560cfc4be845fb9332f74a98d23489220b0c5437aafaaabd128684fd151aaa\u0026",
+    "discord_message_id": "1585012915109371945",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:15:31.0895369Z"
+  },
+  {
     "app_id": "227132",
     "game_name": "Assassin\u2019s Creed\u00AE III - The Tyranny of King Washington: The Redemption",
     "file_name": "227132.lua",
