@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1076080",
+    "game_name": "American Truck Simulator - Forest Machinery",
+    "file_name": "1076080.lua",
+    "file_size_bytes": 280,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1076080/a200a6f2d878ce7428e242b2d2db2bf9e9e493b4/header.jpg?t=1764493956",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585017755034452072/1076080.lua?ex=6b2c2251\u0026is=6b2ad0d1\u0026hm=a97c281205fd93a12c7193bf79fe2a34b91281610ebdb83f6a7d87ece4275003\u0026",
+    "discord_message_id": "1585017754917019764",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:34:45.5484660Z"
+  },
+  {
     "app_id": "1015160",
     "game_name": "American Truck Simulator - Washington",
     "file_name": "1015160.lua",
