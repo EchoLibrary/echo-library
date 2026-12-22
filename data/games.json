@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1068290",
+    "game_name": "Euro Truck Simulator 2 - Pink Ribbon Charity Pack",
+    "file_name": "1068290.lua",
+    "file_size_bytes": 286,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1068290/51758c2a081878c8025d6397d7a07d4c48038bd6/header.jpg?t=1753961140",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585033850755489813/1068290.lua?ex=6b2c314e\u0026is=6b2adfce\u0026hm=9c21c3daebec05efbc484a632a3c1102e1829ca9b97e1d4bed585432c767c08b\u0026",
+    "discord_message_id": "1585033850680115253",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:38:41.8880136Z"
+  },
+  {
     "app_id": "1056761",
     "game_name": "Euro Truck Simulator 2 - Actros Tuning Pack",
     "file_name": "1056761.lua",
