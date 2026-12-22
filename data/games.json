@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1348661",
+    "game_name": "Expansion - Hearts of Iron IV: No Step Back",
+    "file_name": "1348661.lua",
+    "file_size_bytes": 268,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1348661/header.jpg?t=1773763928",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039017995538493/1348661.lua?ex=6b2c361e\u0026is=6b2ae49e\u0026hm=2994d5c0bc10de8a36581c8333b17635f9f30aa098fee418948866c69b122092\u0026",
+    "discord_message_id": "1585039017920168080",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:59:14.6352584Z"
+  },
+  {
     "app_id": "1348660",
     "game_name": "Country Pack - Hearts of Iron IV: Battle for the Bosporus",
     "file_name": "1348660.lua",
