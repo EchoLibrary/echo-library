@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235750",
+    "game_name": "The Sims\u2122 4 Fitness Stuff",
+    "file_name": "1235750.lua",
+    "file_size_bytes": 3249,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235750/header.jpg?t=1758681851",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042231503622287/1235750.lua?ex=6b2c391c\u0026is=6b2ae79c\u0026hm=79df11c13a2d2e09274885b1ef7b78199a19e09f6dc802ee85d14276ab5cf163\u0026",
+    "discord_message_id": "1585042231398768662",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:12:00.5624030Z"
+  },
+  {
     "app_id": "1235747",
     "game_name": "The Sims\u2122 4 Dine Out",
     "file_name": "1235747.lua",
