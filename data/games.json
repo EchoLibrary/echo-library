@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2209650",
+    "game_name": "American Truck Simulator - Oklahoma",
+    "file_name": "2209650.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2209650/4a91c34058c633525ceede79b0405f6b898e3800/header.jpg?t=1794845180",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018008735191210/2209650.lua?ex=6b2c228d\u0026is=6b2ad10d\u0026hm=91a6b72807251bf7e7038802c19b205f5d56a04592530d112ba9e51568ca3af8\u0026",
+    "discord_message_id": "1585018008655634528",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:35:45.7783380Z"
+  },
+  {
     "app_id": "2187930",
     "game_name": "American Truck Simulator - Wild West Paint Jobs Pack",
     "file_name": "2187930.lua",
