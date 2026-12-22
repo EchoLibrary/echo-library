@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "297793",
+    "game_name": "Euro Truck Simulator 2 - Scottish Paint Jobs Pack",
+    "file_name": "297793.lua",
+    "file_size_bytes": 284,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/297793/a9f554a4f824a46e1e7f52e8a3b0279e8f218b67/header.jpg?t=1754032177",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034268181004318/297793.lua?ex=6b2c31b2\u0026is=6b2ae032\u0026hm=414370b0e7d2bebce59b2a79be6a59add89b88a1a9ca6bf8515cc9e84f1d8782\u0026",
+    "discord_message_id": "1585034268130934928",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:21.4826533Z"
+  },
+  {
     "app_id": "297792",
     "game_name": "Euro Truck Simulator 2 - Irish Paint Jobs Pack",
     "file_name": "297792.lua",
