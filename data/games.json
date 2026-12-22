@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3917840",
+    "game_name": "Shaolin vs Wutang Legends",
+    "file_name": "3917840.lua",
+    "file_size_bytes": 376,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917840/265012251c8d39039e6fd8ebf83f3baa81f22fbd/header.jpg?t=1795195319",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585026285065732248/3917840.lua?ex=6b2c2a42\u0026is=6b2ad8c2\u0026hm=6574363431104941cbcf2c9743bb8fa5d476686b1467ba4cc2b20164d33e9b90\u0026",
+    "discord_message_id": "1585026285460127767",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:08:39.3347118Z"
+  },
+  {
     "app_id": "3914860",
     "game_name": "Moss: The Forgotten Relic",
     "file_name": "3914860.lua",
