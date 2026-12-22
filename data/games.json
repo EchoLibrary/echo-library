@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "227129",
+    "game_name": "Assassin\u2019s Creed\u00AE III \u2013 The Battle Hardened Pack",
+    "file_name": "227129.lua",
+    "file_size_bytes": 282,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227129/header.jpg?t=1682459022",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585012847157452800/227129.lua?ex=6b2c1dbe\u0026is=6b2acc3e\u0026hm=e5da7c7793ad4a9c7cd0037dd3f06684a591f50fe9b247b9658082a90fd5ef9f\u0026",
+    "discord_message_id": "1585012847451308054",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:15:14.7256902Z"
+  },
+  {
     "app_id": "208491",
     "game_name": "Assassin\u2019s Creed\u00AE III \u2013 The Hidden Secrets Pack",
     "file_name": "208491.lua",
