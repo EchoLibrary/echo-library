@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3017860",
+    "game_name": "DOOM: The Dark Ages",
+    "file_name": "3017860.lua",
+    "file_size_bytes": 2039,
+    "size_text": "2\u066B0 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg?t=1793834110",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585008145485533265/3017860.lua?ex=6b2c195d\u0026is=6b2ac7dd\u0026hm=d07e594db382ec9de0af00a923b63a82bf05f45cc24c3f31559a8d755b561bd3\u0026",
+    "discord_message_id": "1585008145275814099",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T18:56:33.1210851Z"
+  },
+  {
     "app_id": "3010850",
     "game_name": "Gears of War: E-Day",
     "file_name": "3010850.lua",
