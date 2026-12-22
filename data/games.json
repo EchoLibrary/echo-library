@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3354440",
+    "game_name": "Beat Saber - Metallica - \u0022Atlas, Rise!\u0022",
+    "file_name": "3354440.lua",
+    "file_size_bytes": 523,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354440/header.jpg?t=1790252243",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053122869600398/3354440.lua?ex=6b2c4341\u0026is=6b2af1c1\u0026hm=0244161fb4850066fff9be58b479e0a05de295c6d6f5de98693d7afa7bea0f5f\u0026",
+    "discord_message_id": "1585053122676531332",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:55:17.4730790Z"
+  },
+  {
     "app_id": "3274290",
     "game_name": "Beat Saber - Monstercat Mixtape 2 - Alan Walker - \u0022Wake Up\u0022",
     "file_name": "3274290.lua",
