@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1209471",
+    "game_name": "American Truck Simulator - Colorado",
+    "file_name": "1209471.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1209471/7eb61326d415b68cd939edb6be15a4204ffc1fe3/header.jpg?t=1794845108",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585017836462407691/1209471.lua?ex=6b2c2264\u0026is=6b2ad0e4\u0026hm=4754b37c83168a68a95cd9edd7d4c918225b3d5880a35fc7b4382c084bf3485b\u0026",
+    "discord_message_id": "1585017836395434125",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:35:04.7676046Z"
+  },
+  {
     "app_id": "1209470",
     "game_name": "American Truck Simulator - Idaho",
     "file_name": "1209470.lua",
