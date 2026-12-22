@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "24870",
+    "game_name": "Need for Speed: Shift",
+    "file_name": "24870.lua",
+    "file_size_bytes": 413,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24870/header.jpg?t=1759355309",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585023871533318194/24870.lua?ex=6b2c2803\u0026is=6b2ad683\u0026hm=326294d436745fee664b35d7bb6ad378b60f903b5ebc9e8380e809b2800c5d50\u0026",
+    "discord_message_id": "1585023871428337869",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:59:05.4267851Z"
+  },
+  {
     "app_id": "17430",
     "game_name": "Need for Speed Undercover",
     "file_name": "17430.lua",
