@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3152840",
+    "game_name": "Expansion Pass 1 Bonus - Hearts of Iron IV: Ride of the Valkyries Music",
+    "file_name": "3152840.lua",
+    "file_size_bytes": 308,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3152840/header.jpg?t=1747327058",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039661456429086/3152840.lua?ex=6b2c36b7\u0026is=6b2ae537\u0026hm=d6b869b561db7ef4e1a3a8c5cb05f0628cccbea8756b552318a1fe81df0ccfc7\u0026",
+    "discord_message_id": "1585039661405835326",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:01:47.4255925Z"
+  },
+  {
     "app_id": "3152820",
     "game_name": "Expansion pass 1 Bonus - Hearts of Iron IV: Supporter Pack",
     "file_name": "3152820.lua",
