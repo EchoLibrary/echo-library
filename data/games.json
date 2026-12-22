@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3034940",
+    "game_name": "Euro Truck Simulator 2 - K\u00F6gel Trailer Pack",
+    "file_name": "3034940.lua",
+    "file_size_bytes": 281,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3034940/ad48efd9f6c291ba786639c7032b7ebb29766ac1/header.jpg?t=1753957971",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034296664531034/3034940.lua?ex=6b2c31b8\u0026is=6b2ae038\u0026hm=03622910a9d74c4c4cfd3d0aee6fdeb71464142d6444c2a4ee6830d6ccf99833\u0026",
+    "discord_message_id": "1585034296576446546",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:40:28.7289336Z"
+  },
+  {
     "app_id": "301180",
     "game_name": "Euro Truck Simulator 2 - Flip Paint Designs",
     "file_name": "301180.lua",
