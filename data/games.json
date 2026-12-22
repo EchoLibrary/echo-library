@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "952070",
+    "game_name": "RESIDENT EVIL RESISTANCE",
+    "file_name": "952070.lua",
+    "file_size_bytes": 1226,
+    "size_text": "1\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952070/header.jpg?t=1770602603",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585013345373917405/952070.lua?ex=6b2c1e35\u0026is=6b2accb5\u0026hm=6c5e3b621199eaba1a6a0cc4940445725663bf340a9c12393cce951968948918\u0026",
+    "discord_message_id": "1585013345231306960",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:17:14.0003078Z"
+  },
+  {
     "app_id": "530940",
     "game_name": null,
     "file_name": "530940.lua",
