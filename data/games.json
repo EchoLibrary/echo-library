@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "407470",
+    "game_name": "Assassin\u0027s Creed Syndicate - Steampunk Pack",
+    "file_name": "407470.lua",
+    "file_size_bytes": 319,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407470/header.jpg?t=1453225854",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585013003340742676/407470.lua?ex=6b2c1de4\u0026is=6b2acc64\u0026hm=eef2150911dc9b2b5500c0918763e5c709c053958d722d9a90d9b06d409f8e87\u0026",
+    "discord_message_id": "1585013003198267559",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:15:51.9046479Z"
+  },
+  {
     "app_id": "405080",
     "game_name": "Assassin\u0027s Creed Syndicate - Jack The Ripper",
     "file_name": "405080.lua",
