@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235742",
+    "game_name": "The Sims\u2122 4 StrangerVille",
+    "file_name": "1235742.lua",
+    "file_size_bytes": 3256,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235742/header.jpg?t=1758240236",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042140893810820/1235742.lua?ex=6b2c3907\u0026is=6b2ae787\u0026hm=7baeea827d24b3aec4d2c70b070e09ba37accca1dde3c9ee1f8b60329c12226f\u0026",
+    "discord_message_id": "1585042140709523548",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:11:38.9729134Z"
+  },
+  {
     "app_id": "1235741",
     "game_name": "The Sims\u2122 4 Outdoor Retreat",
     "file_name": "1235741.lua",
