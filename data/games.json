@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3354520",
+    "game_name": "Beat Saber - Metallica - \u0022Fuel\u0022",
+    "file_name": "3354520.lua",
+    "file_size_bytes": 511,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354520/header.jpg?t=1790252269",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053243527135232/3354520.lua?ex=6b2c435e\u0026is=6b2af1de\u0026hm=532753ce1b7bceb5c960473e0931065cc1ad2d86d44b153cc169448641b01299\u0026",
+    "discord_message_id": "1585053243447312621",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:55:46.0689086Z"
+  },
+  {
     "app_id": "3354510",
     "game_name": "Beat Saber - Metallica - \u0022For Whom the Bell Tolls\u0022",
     "file_name": "3354510.lua",
