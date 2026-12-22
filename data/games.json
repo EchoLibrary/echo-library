@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3354470",
+    "game_name": "Beat Saber - Metallica - \u0022Blackened\u0022",
+    "file_name": "3354470.lua",
+    "file_size_bytes": 517,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354470/header.jpg?t=1790252193",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053156390338600/3354470.lua?ex=6b2c4349\u0026is=6b2af1c9\u0026hm=4a98c76140dd8ea58a75c41c68f2863e4bb7bd5357baf80fbf65649ebcbe2d3d\u0026",
+    "discord_message_id": "1585053156688265246",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:55:25.9498536Z"
+  },
+  {
     "app_id": "3354460",
     "game_name": "Beat Saber - Metallica - \u0022Battery\u0022",
     "file_name": "3354460.lua",
