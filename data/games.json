@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "388478",
+    "game_name": null,
+    "file_name": "388478.lua",
+    "file_size_bytes": 320,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/388478/header.jpg",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034710868819999/388478.lua?ex=6b2c321b\u0026is=6b2ae09b\u0026hm=6829bfdaae9b9bc7b9ffc43f832f78f35df855ed417ca496b3020a25a12f21a3\u0026",
+    "discord_message_id": "1585034711602958417",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:42:08.0915623Z"
+  },
+  {
     "app_id": "388477",
     "game_name": "Euro Truck Simulator 2 - Schwarzm\u00FCller Trailer Pack",
     "file_name": "388477.lua",
