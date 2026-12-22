@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235752",
+    "game_name": "The Sims\u2122 4 Perfect Patio Stuff",
+    "file_name": "1235752.lua",
+    "file_size_bytes": 3250,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235752/header.jpg?t=1758326086",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042262382092328/1235752.lua?ex=6b2c3924\u0026is=6b2ae7a4\u0026hm=d68dc69eef01e6fe48f9dcc6e34dfb4232c5e4b35241b65c7026c23bc2baaa48\u0026",
+    "discord_message_id": "1585042262662844647",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:12:10.0451089Z"
+  },
+  {
     "app_id": "1235751",
     "game_name": "The Sims\u2122 4 Vintage Glamour Stuff",
     "file_name": "1235751.lua",
