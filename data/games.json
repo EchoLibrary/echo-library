@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "2585150",
+    "game_name": "American Truck Simulator - Arkansas",
+    "file_name": "2585150.lua",
+    "file_size_bytes": 272,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585150/3fd4fa09d83907b4ab92c085bb2ffea9d65898d5/header.jpg?t=1794845216",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585018072190816419/2585150.lua?ex=6b2c229c\u0026is=6b2ad11c\u0026hm=788a93d8e184025d6fee1e0c7f2e151f036efe6c2c8c177f85a428325a3fb367\u0026",
+    "discord_message_id": "1585018072111255725",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:36:01.2299699Z"
+  },
+  {
     "app_id": "2543810",
     "game_name": "American Truck Simulator - Nebraska",
     "file_name": "2543810.lua",
