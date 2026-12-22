@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1368571",
+    "game_name": "The Sims\u2122 4 Paranormal Stuff Pack",
+    "file_name": "1368571.lua",
+    "file_size_bytes": 3272,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1368571/header.jpg?t=1765922415",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042599935213608/1368571.lua?ex=6b2c3974\u0026is=6b2ae7f4\u0026hm=ce7ad9d1376c16cc28056fadc84b01e21acc0b603b3ea65d5b75c45c79bcb128\u0026",
+    "discord_message_id": "1585042599826428078",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:13:28.1844317Z"
+  },
+  {
     "app_id": "1368570",
     "game_name": "The Sims\u2122 4 Nifty Knitting Stuff Pack",
     "file_name": "1368570.lua",
