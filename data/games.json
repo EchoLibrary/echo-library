@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1235721",
+    "game_name": "The Sims\u2122 4 Cats \u0026 Dogs",
+    "file_name": "1235721.lua",
+    "file_size_bytes": 3272,
+    "size_text": "3\u066B2 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1235721/header.jpg?t=1757964370",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042006403448852/1235721.lua?ex=6b2c38e6\u0026is=6b2ae766\u0026hm=7f04db14d0f67d1ff0736fda8684a2359300dece3551c72cad50918429c053a4\u0026",
+    "discord_message_id": "1585042006315507715",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:11:06.8474665Z"
+  },
+  {
     "app_id": "1235720",
     "game_name": "The Sims\u2122 4 Get Famous",
     "file_name": "1235720.lua",
