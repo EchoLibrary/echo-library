@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1458152",
+    "game_name": "The Sims\u2122 4 Fashion Street Kit",
+    "file_name": "1458152.lua",
+    "file_size_bytes": 2007,
+    "size_text": "2\u066B0 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458152/header.jpg?t=1776704374",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042683024646204/1458152.lua?ex=6b2c3988\u0026is=6b2ae808\u0026hm=32e5ed1f6b9fdbb030960ee67270e9236b5a1a7c0be3aa34fb63f52f79b875d6\u0026",
+    "discord_message_id": "1585042682944819333",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:13:48.1554387Z"
+  },
+  {
     "app_id": "1458151",
     "game_name": "The Sims\u2122 4 Dream Home Decorator Game Pack",
     "file_name": "1458151.lua",
