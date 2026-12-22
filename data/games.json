@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3787240",
+    "game_name": null,
+    "file_name": "3787240.lua",
+    "file_size_bytes": 2144,
+    "size_text": "2\u066B1 KB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/3787240/header.jpg",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585026241071685833/3787240.lua?ex=6b2c2a38\u0026is=6b2ad8b8\u0026hm=05f236625a17a7f1ff54290a4d36f887f31651910ffab171a75603e91b9e75e3\u0026",
+    "discord_message_id": "1585026240946118818",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:08:30.0864873Z"
+  },
+  {
     "app_id": "3654560",
     "game_name": "Plants vs. Zombies\u2122: Replanted",
     "file_name": "3654560.lua",
