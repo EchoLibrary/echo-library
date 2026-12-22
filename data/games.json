@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1159030",
+    "game_name": "Euro Truck Simulator 2 - Bulgarian Paint Jobs  Pack",
+    "file_name": "1159030.lua",
+    "file_size_bytes": 287,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1159030/4a4acf31a28efa958073f20a7b4579dcb1d77dd0/header.jpg?t=1785321591",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585033878442217482/1159030.lua?ex=6b2c3155\u0026is=6b2adfd5\u0026hm=41d652db07c9f771de50b9b3771566090a405c7b318e398f0bfc0908306968e7\u0026",
+    "discord_message_id": "1585033878333169839",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:38:48.7963634Z"
+  },
+  {
     "app_id": "1117140",
     "game_name": "Euro Truck Simulator 2 - Goodyear Tyres Pack",
     "file_name": "1117140.lua",
