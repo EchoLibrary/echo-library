@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "378860",
+    "game_name": "Project CARS 2",
+    "file_name": "378860.lua",
+    "file_size_bytes": 1054,
+    "size_text": "1\u066B0 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/378860/header.jpg?t=1663714740",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585011611951702198/378860.lua?ex=6b2c1c98\u0026is=6b2acb18\u0026hm=0eeca65f6a348b6afffbcf136dae4b9fcaaae12de2820114ff96db44d841114a\u0026",
+    "discord_message_id": "1585011611809226927",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:10:19.8352678Z"
+  },
+  {
     "app_id": "33440",
     "game_name": null,
     "file_name": "33440.lua",
