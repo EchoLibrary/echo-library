@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3751950",
+    "game_name": "Assassin\u0027s Creed Black Flag Resynced",
+    "file_name": "3751950.lua",
+    "file_size_bytes": 4192,
+    "size_text": "4\u066B1 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/9b046115b1663a4be2b252712328e4f6c162da68/header.jpg?t=1797858728",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585012966913482863/3751950.lua?ex=6b2c1ddb\u0026is=6b2acc5b\u0026hm=c5feb6f7cac17dbfe31c3b21c47e533d5cac34612f5db0af018b36d038985d82\u0026",
+    "discord_message_id": "1585012966820946024",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T19:15:43.7948293Z"
+  },
+  {
     "app_id": "3159330",
     "game_name": "Assassin\u2019s Creed Shadows",
     "file_name": "3159330.lua",
