@@ -8,6 +8,6 @@ window.ECHO_SITE_CONFIG = {
   "DISCORD_INVITE_URL": "https://discord.gg/seAMCpJ4a",
   "REQUIRE_LICENSE_ON_DOWNLOAD": true,
   "SUPABASE_URL": "https://pfglxvusqwqycaikgnau.supabase.co",
-  "SUPABASE_ANON_KEY": "eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBmZ2x4dnVzcXdxeWNhaWtnbmF1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxNTg5OTQsImV4cCI6MjExMjczNDk5NH0.o9mMaQICd9ESv0Jec_xIzfh27l_9ygtp9RqwuVGrhmM",
+  "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBmZ2x4dnVzcXdxeWNhaWtnbmF1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxNTg5OTQsImV4cCI6MjExMjczNDk5NH0.o9mMaQICd9ESv0Jec_xIzfh27l_9ygtp9RqwuVGrhmM",
   "REFRESH_SECONDS": 60
 };
