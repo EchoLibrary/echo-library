@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "318500",
+    "game_name": "Euro Truck Simulator 2 - German Paint Jobs Pack",
+    "file_name": "318500.lua",
+    "file_size_bytes": 342,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/318500/header.jpg?t=1754031789",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034447026389154/318500.lua?ex=6b2c31dc\u0026is=6b2ae05c\u0026hm=2b80034cdcbbe09800d488b1afa04f614c5f0e3c5e9453125cce158ae44beeac\u0026",
+    "discord_message_id": "1585034447332311051",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:41:04.1661310Z"
+  },
+  {
     "app_id": "304214",
     "game_name": "Euro Truck Simulator 2 - High Power Cargo Pack",
     "file_name": "304214.lua",
