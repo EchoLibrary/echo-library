@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3365040",
+    "game_name": "Atelier Ryza 2: Lost Legends \u0026 the Secret Fairy DX",
+    "file_name": "3365040.lua",
+    "file_size_bytes": 765,
+    "size_text": "0\u066B7 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365040/f96e173ecb35deb446b96cb1d3ca0bd85503fb02/header.jpg?t=1793770311",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585048660864143430/3365040.lua?ex=6b2c3f19\u0026is=6b2aed99\u0026hm=f63198022d3710076e3a741aa7d315d2ea275494f3a4e7f9c1dca4a70bdd9156\u0026",
+    "discord_message_id": "1585048660779991223",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:37:33.1162649Z"
+  },
+  {
     "app_id": "3339880",
     "game_name": "OFF",
     "file_name": "3339880.lua",
