@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "258460",
+    "game_name": "Euro Truck Simulator 2 - Halloween Paint Jobs Pack",
+    "file_name": "258460.lua",
+    "file_size_bytes": 285,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/258460/99ae39872abfcc6ee632763ab14ebe882db3780b/header.jpg?t=1754908390",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034114925330564/258460.lua?ex=6b2c318d\u0026is=6b2ae00d\u0026hm=47f0de9b91fcb6c5e96c4b67ca8ca0aae9902072ccff6dd63280f28e76faf9a9\u0026",
+    "discord_message_id": "1585034115122729122",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:39:45.0536710Z"
+  },
+  {
     "app_id": "2579670",
     "game_name": "Euro Truck Simulator 2 - Modern Lines Paint Jobs Pack",
     "file_name": "2579670.lua",
