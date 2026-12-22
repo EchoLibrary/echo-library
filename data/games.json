@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3354510",
+    "game_name": "Beat Saber - Metallica - \u0022For Whom the Bell Tolls\u0022",
+    "file_name": "3354510.lua",
+    "file_size_bytes": 545,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354510/header.jpg?t=1790252096",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053227244851352/3354510.lua?ex=6b2c435a\u0026is=6b2af1da\u0026hm=f3ea5891799391923c6c41adaed16182bf38554e4eb2d51ca576646331c0ac6d\u0026",
+    "discord_message_id": "1585053227441848321",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:55:42.2948992Z"
+  },
+  {
     "app_id": "3354500",
     "game_name": "Beat Saber - Metallica - \u0022Fade to Black\u0022",
     "file_name": "3354500.lua",
