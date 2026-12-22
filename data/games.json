@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "584140",
+    "game_name": "Expansion - Hearts of Iron IV: Death or Dishonor",
+    "file_name": "584140.lua",
+    "file_size_bytes": 271,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/584140/header.jpg?t=1726490722",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039949865160805/584140.lua?ex=6b2c36fc\u0026is=6b2ae57c\u0026hm=15f8a1acdd7be3fda8ef862a76decee867b55a38442cdfc41ad4b4c8b854bc99\u0026",
+    "discord_message_id": "1585039949781139650",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:02:56.2331606Z"
+  },
+  {
     "app_id": "530760",
     "game_name": "Expansion - Hearts of Iron IV: Together for Victory",
     "file_name": "530760.lua",
