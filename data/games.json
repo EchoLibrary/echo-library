@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "347211",
+    "game_name": "Euro Truck Simulator 2 - Swedish Paint Jobs Pack",
+    "file_name": "347211.lua",
+    "file_size_bytes": 283,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/347211/f6b9d2187397bdbde14583ab974e8cd6c7466170/header.jpg?t=1768998266",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034546062172240/347211.lua?ex=6b2c31f4\u0026is=6b2ae074\u0026hm=e1c5adaa292acbe3f8d7666012f45b731b390403e3ff4885c1cd150307f3caf3\u0026",
+    "discord_message_id": "1585034545970024632",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:41:27.7052117Z"
+  },
+  {
     "app_id": "347210",
     "game_name": "Euro Truck Simulator 2 - Danish Paint Jobs Pack",
     "file_name": "347210.lua",
