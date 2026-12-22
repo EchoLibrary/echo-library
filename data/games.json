@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3354700",
+    "game_name": "Beat Saber - Metallica - \u0022Seek \u0026 Destroy\u0022",
+    "file_name": "3354700.lua",
+    "file_size_bytes": 527,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354700/header.jpg?t=1768767679",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585053382576705536/3354700.lua?ex=6b2c437f\u0026is=6b2af1ff\u0026hm=48e0b2840fc2265fc6d8fe3a58d2bd532c98bb36b5567622e1f20db83fbf7680\u0026",
+    "discord_message_id": "1585053382513533030",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:56:19.2554425Z"
+  },
+  {
     "app_id": "3354690",
     "game_name": "Beat Saber - Metallica - \u0022Sad But True\u0022",
     "file_name": "3354690.lua",
