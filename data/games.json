@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1579992",
+    "game_name": "Music - Hearts of Iron IV: Songs of the Eastern Front",
+    "file_name": "1579992.lua",
+    "file_size_bytes": 290,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1579992/header.jpg?t=1773764456",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039064770543836/1579992.lua?ex=6b2c3629\u0026is=6b2ae4a9\u0026hm=45c1768ca11d5546cf7466079f18129485535b0bca22d48dfc1b2669c4a5ab74\u0026",
+    "discord_message_id": "1585039064686399570",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:59:28.9931012Z"
+  },
+  {
     "app_id": "1579991",
     "game_name": "Cosmetic Pack - Hearts of Iron IV: Eastern Front Planes",
     "file_name": "1579991.lua",
