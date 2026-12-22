@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3365050",
+    "game_name": "Atelier Ryza 3: Alchemist of the End \u0026 the Secret Key DX",
+    "file_name": "3365050.lua",
+    "file_size_bytes": 777,
+    "size_text": "0\u066B8 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3365050/88463ca3fdb8b19cfd4eed0aef01645f8a47e80d/header.jpg?t=1793770206",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585048676454367314/3365050.lua?ex=6b2c3f1d\u0026is=6b2aed9d\u0026hm=549fa8d3ff183268e19d1372afedbe08a009088685d7cb7d5a1ea528295deef6\u0026",
+    "discord_message_id": "1585048676617949326",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:37:36.9334650Z"
+  },
+  {
     "app_id": "3365040",
     "game_name": "Atelier Ryza 2: Lost Legends \u0026 the Secret Fairy DX",
     "file_name": "3365040.lua",
