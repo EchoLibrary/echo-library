@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "461240",
+    "game_name": "Euro Truck Simulator 2 - Slovak Paint Jobs Pack",
+    "file_name": "461240.lua",
+    "file_size_bytes": 282,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/461240/ad800010a47045fb0da30f9d677b8ee9f2ff91d1/header.jpg?t=1754028713",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585034741936033863/461240.lua?ex=6b2c3222\u0026is=6b2ae0a2\u0026hm=ed6ce61f656092e839bee6ad029d5822ab729b3cf36862e1644989fdbcc9602e\u0026",
+    "discord_message_id": "1585034741764071429",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:42:14.4668171Z"
+  },
+  {
     "app_id": "388479",
     "game_name": "Euro Truck Simulator 2 - Hungarian Paint Jobs Pack",
     "file_name": "388479.lua",
