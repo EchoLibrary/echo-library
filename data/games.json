@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "214981",
+    "game_name": "Hearts of Iron III: Sounds of Conflict",
+    "file_name": "214981.lua",
+    "file_size_bytes": 273,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214981/header.jpg?t=1589811799",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039222660792543/214981.lua?ex=6b2c364f\u0026is=6b2ae4cf\u0026hm=9577317712bd23261b2dd60b116fc9eaf4db1d1f8e47af48f144c781a8237ee3\u0026",
+    "discord_message_id": "1585039223042605337",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:00:05.4254208Z"
+  },
+  {
     "app_id": "214980",
     "game_name": "Hearts of Iron III: US Infantry Sprite Pack",
     "file_name": "214980.lua",
