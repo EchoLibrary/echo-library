@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "214980",
+    "game_name": "Hearts of Iron III: US Infantry Sprite Pack",
+    "file_name": "214980.lua",
+    "file_size_bytes": 278,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214980/header.jpg?t=1589811635",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585039198216523887/214980.lua?ex=6b2c3649\u0026is=6b2ae4c9\u0026hm=451f3ce752d6c983d63a09918fc1e761257f47df03c44c75e3b1cdfab6b11e97\u0026",
+    "discord_message_id": "1585039198468051117",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T20:59:59.4001275Z"
+  },
+  {
     "app_id": "1880660",
     "game_name": null,
     "file_name": "1880660.lua",
