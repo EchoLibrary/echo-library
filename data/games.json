@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1816550",
+    "game_name": "The Sims\u2122 4 High School Years Expansion Pack",
+    "file_name": "1816550.lua",
+    "file_size_bytes": 2930,
+    "size_text": "2\u066B9 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1816550/header.jpg?t=1775765076",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585042885336768532/1816550.lua?ex=6b2c39b8\u0026is=6b2ae838\u0026hm=e0cb3508e51e7f3f1a330ce0d9cab6e9944384dab5e578c75b22c53780de4e29\u0026",
+    "discord_message_id": "1585042885685026997",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-22T21:14:37.4179005Z"
+  },
+  {
     "app_id": "1776780",
     "game_name": "The Sims\u2122 4 Werewolves Game Pack",
     "file_name": "1776780.lua",
