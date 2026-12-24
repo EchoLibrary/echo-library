@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5673600",
+    "game_name": "1,000,000 Zombies",
+    "file_name": "5673600.lua",
+    "file_size_bytes": 344,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/f1af2b28e21c6c465b70ad6207c310c17a0ce860/header_alt_assets_0.jpg?t=1798128267",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585752664501915719/5673600.lua?ex=6b2ecec1\u0026is=6b2d7d41\u0026hm=bf62db69a439db5b2cf4a8e97f8bc34a8612193d619369f06584c1d9fc09fda0\u0026",
+    "discord_message_id": "1585752664442933310",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T20:15:07.4330356Z"
+  },
+  {
     "app_id": "5608340",
     "game_name": "Xiangqi : Little Kingdom - Includes Korean Chess",
     "file_name": "5608340.lua",
