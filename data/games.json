@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5393340",
+    "game_name": "Pack Goblin",
+    "file_name": "5393340.lua",
+    "file_size_bytes": 539,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393340/4f848be39e18ded68d193b16255310b31ba7d6ea/header.jpg?t=1797783860",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585799010591969410/5393340.lua?ex=6b2ef9ea\u0026is=6b2da86a\u0026hm=f1480fc7951100b8e79884bc819c7137065d69460359447ab0f5840b336e2291\u0026",
+    "discord_message_id": "1585799010537570376",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T23:19:10.6305970Z"
+  },
+  {
     "app_id": "5395260",
     "game_name": "JAPAN BUS SIMULATOR",
     "file_name": "5395260.lua",
