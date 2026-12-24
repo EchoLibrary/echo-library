@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5305270",
+    "game_name": "Letters from the Springs",
+    "file_name": "5305270.lua",
+    "file_size_bytes": 421,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305270/acce93eb7cc9ef6d9480f6ed5246f6154fd0fb31/header.jpg?t=1797737309",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585806380239945850/5305270.lua?ex=6b2f00c7\u0026is=6b2daf47\u0026hm=35b056405c053a77588c6d83325091fd7fbad3235f2c6acb1a48fb7139a2551f\u0026",
+    "discord_message_id": "1585806380172845148",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T23:48:28.1879802Z"
+  },
+  {
     "app_id": "5306540",
     "game_name": "Groundwork Simulator",
     "file_name": "5306540.lua",
