@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5467360",
+    "game_name": "University Architect",
+    "file_name": "5467360.lua",
+    "file_size_bytes": 648,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467360/1b407f6595b0e9ebd90da3f202ca6eccce309976/header.jpg?t=1798117697",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585790179707195422/5467360.lua?ex=6b2ef1b1\u0026is=6b2da031\u0026hm=e99c28c4813a193275e2be8f3868cae3a225fbec46f5e513276d8c0bde1c9059\u0026",
+    "discord_message_id": "1585790179850059797",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T22:44:05.7211048Z"
+  },
+  {
     "app_id": "5470850",
     "game_name": "\u7EA2\u697C\u68A6\uFF1A\u6797\u9EDB\u7389\u4E0E\u5317\u9759\u738B",
     "file_name": "5470850.lua",
