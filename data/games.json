@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5670490",
+    "game_name": "The Battle of Santa Claus",
+    "file_name": "5670490.lua",
+    "file_size_bytes": 368,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670490/a647ccf286a923933458719efd6adc0c7931642b/header.jpg?t=1797692278",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585752753177763912/5670490.lua?ex=6b2eced6\u0026is=6b2d7d56\u0026hm=1ccd52a48a531f5d4993549af31af78753a458c42483a359544b9fd7101ea7e7\u0026",
+    "discord_message_id": "1585752754540904489",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T20:15:33.7531897Z"
+  },
+  {
     "app_id": "5673600",
     "game_name": "1,000,000 Zombies",
     "file_name": "5673600.lua",
