@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5432280",
+    "game_name": "Cursor Cult",
+    "file_name": "5432280.lua",
+    "file_size_bytes": 326,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432280/37fb592b12839a05726aa03b32f9da59f5833f4e/header.jpg?t=1794889620",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585792722730623096/5432280.lua?ex=6b2ef40f\u0026is=6b2da28f\u0026hm=9ebdc8c95c7407c18d41edb6019f7a52731ed9655ad0f1bce2f413e33340836a\u0026",
+    "discord_message_id": "1585792722956980345",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T22:54:14.8123335Z"
+  },
+  {
     "app_id": "5438180",
     "game_name": "vlaina",
     "file_name": "5438180.lua",
