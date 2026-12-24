@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1064222",
+    "game_name": null,
+    "file_name": "1064222_4251229898993976945.manifest",
+    "file_size_bytes": 378656,
+    "size_text": "369\u066B8 KB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1064222/header.jpg",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585453206195150918/1064222_4251229898993976945.manifest?ex=6b2db7dc\u0026is=6b2c665c\u0026hm=625f33d8a9d2972f9d9ad6e972af266969c5888837c7a9c19bedd16f14252b06\u0026",
+    "discord_message_id": "1585453207138865352",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T00:25:03.1393802Z"
+  },
+  {
     "app_id": "1058360",
     "game_name": "Shadow of the Tomb Raider - Sworn Defender",
     "file_name": "1058360_1045501223646568661.manifest",
