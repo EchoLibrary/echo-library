@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5416430",
+    "game_name": "The Hero\u0027s Legacy",
+    "file_name": "5416430.lua",
+    "file_size_bytes": 749,
+    "size_text": "0\u066B7 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416430/b44ab19b46c833ae0b23a587eda50abbe33cd647/header_alt_assets_0.jpg?t=1798146072",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585797626228375683/5416430.lua?ex=6b2ef8a0\u0026is=6b2da720\u0026hm=3be9667a3c25a4315aff239268012c38a7da9006a97292eb65541c2b47ad8679\u0026",
+    "discord_message_id": "1585797626501009561",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T23:13:41.1461127Z"
+  },
+  {
     "app_id": "5417030",
     "game_name": "Find The Gold",
     "file_name": "5417030.lua",
