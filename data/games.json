@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5337420",
+    "game_name": "Hardpack Rally",
+    "file_name": "5337420.lua",
+    "file_size_bytes": 333,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337420/5c098c1b278d25702f666ece3e67e226d0a48103/header.jpg?t=1798078440",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585803404679057569/5337420.lua?ex=6b2efe02\u0026is=6b2dac82\u0026hm=00607162b8ee7a6f917d33f726390e8e3bd6d608715f17197a4bb0fc98435b63\u0026",
+    "discord_message_id": "1585803404561883282",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T23:36:38.8422280Z"
+  },
+  {
     "app_id": "5338720",
     "game_name": "Guild of Souls",
     "file_name": "5338720.lua",
