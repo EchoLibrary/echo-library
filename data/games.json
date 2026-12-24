@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5288270",
+    "game_name": "Mightmancer",
+    "file_name": "5288270.lua",
+    "file_size_bytes": 327,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5288270/d4dddd9cd34ef662c3abcfbcb1179504c393fd06/header.jpg?t=1797889736",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585807323970932848/5288270.lua?ex=6b2f01a8\u0026is=6b2db028\u0026hm=250c898fa91a89718d869dd5a618bb7528fb6a9673cf8a39664f13266e6596be\u0026",
+    "discord_message_id": "1585807323891368050",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T23:52:12.8597243Z"
+  },
+  {
     "app_id": "5289010",
     "game_name": "Awaiting Orders: Machi",
     "file_name": "5289010.lua",
