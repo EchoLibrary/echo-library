@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "N/A",
+    "game_name": null,
+    "file_name": "DepotBoxTool.exe",
+    "file_size_bytes": 12834304,
+    "size_text": "12\u066B24 MB",
+    "cover_url": null,
+    "download_url": null,
+    "discord_message_id": "1585487563420860619",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T02:41:33.5284201Z"
+  },
+  {
     "app_id": "5794721",
     "game_name": null,
     "file_name": "5794721_4986349993119000811.manifest",
