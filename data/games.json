@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5335850",
+    "game_name": "Idle Abyss Princesses",
+    "file_name": "5335850.lua",
+    "file_size_bytes": 1408,
+    "size_text": "1\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335850/b7698a6b1b94ad7d9e27e7f261e9c6dbaee4938c/header.jpg?t=1796916979",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585803510518251653/5335850.lua?ex=6b2efe1b\u0026is=6b2dac9b\u0026hm=17204277e1ca494a8fd1a3f23d821c0380a06f121960f9d15b7d37b26bb1142a\u0026",
+    "discord_message_id": "1585803510459662550",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T23:37:03.4566064Z"
+  },
+  {
     "app_id": "5337420",
     "game_name": "Hardpack Rally",
     "file_name": "5337420.lua",
