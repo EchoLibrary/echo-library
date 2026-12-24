@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5666520",
+    "game_name": "StarBurst Incremental",
+    "file_name": "5666520.lua",
+    "file_size_bytes": 356,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666520/96fe35189830986da54e9543dceff2bd291e5836/header.jpg?t=1797727778",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585745773809762324/5666520.lua?ex=6b2ec856\u0026is=6b2d76d6\u0026hm=749a02dd4daf074f9ec648094bde62c8ff832841e8f7934ef0e45fb958cbe1d8\u0026",
+    "discord_message_id": "1585745774153830644",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T19:47:46.4271483Z"
+  },
+  {
     "app_id": "5668070",
     "game_name": "Feierabend",
     "file_name": "5668070.lua",
