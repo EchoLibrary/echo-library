@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5442050",
+    "game_name": "Jewel Match Solitaire Winterscapes 4 - Collector\u0027s Edition",
+    "file_name": "5442050.lua",
+    "file_size_bytes": 467,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5442050/1968c6f0c4a38d5004e113bc85bedcb26179c6e8/header.jpg?t=1796320738",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585792500927569940/5442050.lua?ex=6b2ef3da\u0026is=6b2da25a\u0026hm=abcfeb329b9e792163c58c7c58cf47656ffce363d99d3ef571e358ffc3f08f41\u0026",
+    "discord_message_id": "1585792500734369854",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T22:53:19.3994841Z"
+  },
+  {
     "app_id": "5448440",
     "game_name": "Neverwake",
     "file_name": "5448440.lua",
