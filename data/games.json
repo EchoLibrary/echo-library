@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5482030",
+    "game_name": "Everlamp",
+    "file_name": "5482030.lua",
+    "file_size_bytes": 318,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482030/d023812e2de1a59c51b38b9d212f6b8334a58c39/header.jpg?t=1797742645",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585788543316533339/5482030.lua?ex=6b2ef02b\u0026is=6b2d9eab\u0026hm=db23d73763083077c4aa81682527b664599483938657df233df3cc1ab36c63a3\u0026",
+    "discord_message_id": "1585788543161081899",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T22:37:35.5017059Z"
+  },
+  {
     "app_id": "5482350",
     "game_name": "Touhou Chess",
     "file_name": "5482350.lua",
