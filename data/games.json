@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5668070",
+    "game_name": "Feierabend",
+    "file_name": "5668070.lua",
+    "file_size_bytes": 739,
+    "size_text": "0\u066B7 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668070/5bda7941ec9171a50b12fba5e4bb1d073703b681/header.jpg?t=1797670872",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585745667836350565/5668070.lua?ex=6b2ec83c\u0026is=6b2d76bc\u0026hm=759e704c3e6d9c282f60648aeac3f467d61fc8a00ad1a189ef7b23f230113053\u0026",
+    "discord_message_id": "1585745667702399078",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T19:47:18.8273979Z"
+  },
+  {
     "app_id": "5668510",
     "game_name": "Suzy Says!",
     "file_name": "5668510.lua",
