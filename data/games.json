@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5489700",
+    "game_name": "Tapal: AI Desktop Companion",
+    "file_name": "5489700.lua",
+    "file_size_bytes": 588,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489700/f68407298bf4f5d2988e5e571e32e15dd0e50ae7/header.jpg?t=1798122422",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585785943342846062/5489700.lua?ex=6b2eedbf\u0026is=6b2d9c3f\u0026hm=ab37d63de6777a822ca1fc7956a20018344e6039a0a0c4db7d83c7f45476b587\u0026",
+    "discord_message_id": "1585785943145582656",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T22:27:15.4759033Z"
+  },
+  {
     "app_id": "5490130",
     "game_name": "Amezida",
     "file_name": "5490130.lua",
