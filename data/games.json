@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5676340",
+    "game_name": "Doodle Chimera",
+    "file_name": "5676340.lua",
+    "file_size_bytes": 550,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676340/024257f2270f6f85d0d9e5095ccaa6feca620618/header.jpg?t=1797994851",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585744263990218844/5676340.lua?ex=6b2ec6ee\u0026is=6b2d756e\u0026hm=292ca336f1ae7d1275985b4f22e35fa0c303afdc78a9886907aa674e9abce76b\u0026",
+    "discord_message_id": "1585744263919173706",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T19:41:42.2767661Z"
+  },
+  {
     "app_id": "5677900",
     "game_name": "My Strange Plant",
     "file_name": "5677900.lua",
