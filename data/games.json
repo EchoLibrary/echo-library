@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "1064226",
+    "game_name": null,
+    "file_name": "1064226_1185971278520087384.manifest",
+    "file_size_bytes": 495747,
+    "size_text": "484\u066B1 KB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1064226/header.jpg",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585453287342080110/1064226_1185971278520087384.manifest?ex=6b2db7f0\u0026is=6b2c6670\u0026hm=26f2f0d4abd372d681ae707c046dd58429996ff252cc272a52b2a332128eab6e\u0026",
+    "discord_message_id": "1585453287614972104",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T00:25:21.5408379Z"
+  },
+  {
     "app_id": "1064225",
     "game_name": null,
     "file_name": "1064225_2839831772411294252.manifest",
