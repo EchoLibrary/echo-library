@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5479230",
+    "game_name": "Work to Travel",
+    "file_name": "5479230.lua",
+    "file_size_bytes": 612,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479230/0795e48c0269e09ba905459006f452ec1d5e2f50/header.jpg?t=1797695690",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585788740100685915/5479230.lua?ex=6b2ef05a\u0026is=6b2d9eda\u0026hm=0ef29bbf31f5fe3ff55efcf2100623b181f0a71aa0c49208ed3e556b979c932f\u0026",
+    "discord_message_id": "1585788740016537675",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T22:38:21.9416459Z"
+  },
+  {
     "app_id": "5480090",
     "game_name": "Idle War Legion: WW2",
     "file_name": "5480090.lua",
