@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5417030",
+    "game_name": "Find The Gold",
+    "file_name": "5417030.lua",
+    "file_size_bytes": 332,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417030/95f7dd226de08cea4d623cf52f1a05a3dd6c1e0e/header.jpg?t=1797593046",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585793848326488186/5417030.lua?ex=6b2ef51c\u0026is=6b2da39c\u0026hm=073863ecf1b50b4fd1f00e595236d2b7ef722887530fceb55eb3e381433bef56\u0026",
+    "discord_message_id": "1585793848259645462",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T22:58:43.5988233Z"
+  },
+  {
     "app_id": "5420410",
     "game_name": "Lebamap",
     "file_name": "5420410.lua",
