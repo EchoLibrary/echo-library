@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5272700",
+    "game_name": "PAWSHOT",
+    "file_name": "5272700.lua",
+    "file_size_bytes": 529,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5272700/a8cb24973ffdccc2fa31438ae03f576bb8fdc7fe/header.jpg?t=1797012032",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585809131158380554/5272700.lua?ex=6b2f0357\u0026is=6b2db1d7\u0026hm=fe1b5655b2362633371c3bc5470ce410350aff895df46f03e4d1e25ee819c2fa\u0026",
+    "discord_message_id": "1585809130927431685",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T23:59:23.6588031Z"
+  },
+  {
     "app_id": "5274670",
     "game_name": "Revengeful dwell",
     "file_name": "5274670.lua",
