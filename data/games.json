@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5794721",
+    "game_name": null,
+    "file_name": "5794721_4986349993119000811.manifest",
+    "file_size_bytes": 15319,
+    "size_text": "15\u066B0 KB",
+    "cover_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/5794721/header.jpg",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585483036034605196/5794721_4986349993119000811.manifest?ex=6b2dd3a4\u0026is=6b2c8224\u0026hm=cfc69468028b135ec2770800d734cb20dc5ec9ecc4873f9795fdaed91cd277f5\u0026",
+    "discord_message_id": "1585483035887796308",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T02:23:34.1536854Z"
+  },
+  {
     "app_id": "5794720",
     "game_name": "Peel These Walls",
     "file_name": "5794720.lua",
