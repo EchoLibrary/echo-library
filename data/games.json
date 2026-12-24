@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5461760",
+    "game_name": "Abyss Walker",
+    "file_name": "5461760.lua",
+    "file_size_bytes": 330,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5461760/03615572f0693a8917112993a99111e38d8d8d1d/header.jpg?t=1797601102",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585790592322109601/5461760.lua?ex=6b2ef213\u0026is=6b2da093\u0026hm=8c5457df5401cd37bc587362074ef196d0657fbf285aa11e0ae5ad5ebae1be20\u0026",
+    "discord_message_id": "1585790592258932949",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-24T22:45:45.1053559Z"
+  },
+  {
     "app_id": "5462360",
     "game_name": "\u725B\u4E3C\u5E97\u30B7\u30DF\u30E5\u30EC\u30FC\u30BF\u30FC",
     "file_name": "5462360.lua",
