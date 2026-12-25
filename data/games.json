@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5204830",
+    "game_name": "Deleted Wiki: Clean Up the Lost Files",
+    "file_name": "5204830.lua",
+    "file_size_bytes": 690,
+    "size_text": "0\u066B7 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204830/7b83bfede964dce45f84a1e98e742d04e0ed3bd9/header.jpg?t=1790798785",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585818991350517810/5204830.lua?ex=6b2f0c86\u0026is=6b2dbb06\u0026hm=10a7c5eb6f90d041626636fd5cb808889eb4b9169681cd32fcd7ceecef093f4e\u0026",
+    "discord_message_id": "1585818991304253563",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T00:38:34.4252978Z"
+  },
+  {
     "app_id": "5206350",
     "game_name": "\u9AD8\u4E09\u6700\u540E300\u5929",
     "file_name": "5206350.lua",
