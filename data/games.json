@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5339480",
+    "game_name": "Terra Machina",
+    "file_name": "5339480.lua",
+    "file_size_bytes": 332,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339480/bed99fc4148653fcbdf815ad07de5e7eba5bf2b3/header.jpg?t=1797189067",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586120841702408282/5339480.lua?ex=6b3025a5\u0026is=6b2ed425\u0026hm=ad56af137a8d0dc43a8c9884620b651396e890334d8e2573aed1a318e4dac1a9\u0026",
+    "discord_message_id": "1586120841865859114",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T20:38:41.6039265Z"
+  },
+  {
     "app_id": "5375270",
     "game_name": "BIGGER BEASTS!",
     "file_name": "5375270.lua",
