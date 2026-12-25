@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4899720",
+    "game_name": "Quack or Die",
+    "file_name": "4899720.lua",
+    "file_size_bytes": 328,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4899720/b01e7555e668a1c944df3eb79b2f1e15b0aac5e5/header.jpg?t=1785241778",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586138254606995571/4899720.lua?ex=6b3035dc\u0026is=6b2ee45c\u0026hm=0ac93f96310aea301c337c23e5197f617ab3ed728d094006f437b7c9cbfbdf5a\u0026",
+    "discord_message_id": "1586138254514851852",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T21:47:14.5957750Z"
+  },
+  {
     "app_id": "4900300",
     "game_name": "Dust Bunny Simulator",
     "file_name": "4900300.lua",
