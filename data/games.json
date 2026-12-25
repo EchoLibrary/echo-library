@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5457060",
+    "game_name": "Shogi2",
+    "file_name": "5457060.lua",
+    "file_size_bytes": 655,
+    "size_text": "0\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457060/2a9da345027306f78842b4500f6898fc1123e207/header.jpg?t=1797238944",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586115677977186387/5457060.lua?ex=6b3020d6\u0026is=6b2ecf56\u0026hm=704434b304bb7779363c88495bee23045720346c58c26ea6a226822c373b0f13\u0026",
+    "discord_message_id": "1586115678207877262",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T20:17:44.0280544Z"
+  },
+  {
     "app_id": "5459890",
     "game_name": "\u7075\u53F0;RESONANCE",
     "file_name": "5459890.lua",
