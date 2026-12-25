@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4958210",
+    "game_name": "Pet Diary",
+    "file_name": "4958210.lua",
+    "file_size_bytes": 362,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958210/879f0e2d534a6b9c9139384cfd83ed10c17abe35/header.jpg?t=1788349807",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586110885141684345/4958210.lua?ex=6b301c5f\u0026is=6b2ecadf\u0026hm=b6927637a9203d224c69aad6569877379a5f2454e8d0d8cad210fd7cf60b3300\u0026",
+    "discord_message_id": "1586110885024235582",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T19:58:40.0668664Z"
+  },
+  {
     "app_id": "4958460",
     "game_name": "Touhou Bansho Cards",
     "file_name": "4958460.lua",
