@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4997080",
+    "game_name": "Big Tiddy Goth Baddie\uD83D\uDDA4\u26D3\uFE0F",
+    "file_name": "4997080.lua",
+    "file_size_bytes": 1029,
+    "size_text": "1\u066B0 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997080/0448ebad214b7101d2788b3080a0fdbe2d8149ee/header.jpg?t=1795117376",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586101972485021917/4997080.lua?ex=6b301412\u0026is=6b2ec292\u0026hm=a777616dd4e03c4790d45d70513cc5de74c37da6a7de03dce9062372f304f230\u0026",
+    "discord_message_id": "1586101972396806319",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T19:23:16.1121298Z"
+  },
+  {
     "app_id": "4997240",
     "game_name": "Nonoko: Lofi Days",
     "file_name": "4997240.lua",
