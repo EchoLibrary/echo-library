@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4969370",
+    "game_name": "Shadows of Christmas Eve",
+    "file_name": "4969370.lua",
+    "file_size_bytes": 420,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969370/eb6423a0eccefd69153e855cf76a98692b0dad39/header.jpg?t=1798086974",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586108180096880781/4969370.lua?ex=6b3019da\u0026is=6b2ec85a\u0026hm=63434f3f243578ed9f41007940193691055329403506351406b8420cfaf9e63b\u0026",
+    "discord_message_id": "1586108180365320253",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T19:48:03.2672265Z"
+  },
+  {
     "app_id": "4972050",
     "game_name": "Resettle",
     "file_name": "4972050.lua",
