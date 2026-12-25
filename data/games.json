@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4944020",
+    "game_name": "Idle Heroes Saga",
+    "file_name": "4944020.lua",
+    "file_size_bytes": 384,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944020/b8617c6c32da661f8810166e0872c604d682633c/header.jpg?t=1788231671",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586125947772477460/4944020.lua?ex=6b302a66\u0026is=6b2ed8e6\u0026hm=5428fc79943d8b34d7000651e70ef948387dfe5325c4d8274b2608982f2a1f18\u0026",
+    "discord_message_id": "1586125948007350442",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T20:58:26.4207356Z"
+  },
+  {
     "app_id": "4944570",
     "game_name": "Cats MiaoMiaoMiao~",
     "file_name": "4944570.lua",
