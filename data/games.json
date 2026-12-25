@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5024930",
+    "game_name": "Eternal Drifter",
+    "file_name": "5024930.lua",
+    "file_size_bytes": 338,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024930/d92e294ece3df8b48e754e5b9df183ebfbd4f1e6/header.jpg?t=1798120042",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585852249140371519/5024930.lua?ex=6b2f2b7f\u0026is=6b2dd9ff\u0026hm=fa50fac09550129dbf066c8037ba934bae153e91cd3c0ea5a81e78caf0c1d5b7\u0026",
+    "discord_message_id": "1585852249018470413",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T02:50:41.4628289Z"
+  },
+  {
     "app_id": "5025100",
     "game_name": null,
     "file_name": "5025100.lua",
