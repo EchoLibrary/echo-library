@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4921760",
+    "game_name": "Heroes Of Might And Magic III",
+    "file_name": "4921760.lua",
+    "file_size_bytes": 1685,
+    "size_text": "1\u066B6 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/54b7d427668c3d073853251d990ec3d6c195171d/header.jpg?t=1790180698",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586132084529828031/4921760.lua?ex=6b30301d\u0026is=6b2ede9d\u0026hm=ce13a14bbd689aad001df5aa39c28410cb06326d736819100118433fc15ab774\u0026",
+    "discord_message_id": "1586132084781744250",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T21:22:43.2439194Z"
+  },
+  {
     "app_id": "4922070",
     "game_name": "No Such Person",
     "file_name": "4922070.lua",
