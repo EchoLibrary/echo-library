@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4954910",
+    "game_name": "Scam With Your Friends",
+    "file_name": "4954910.lua",
+    "file_size_bytes": 488,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/128effac3212fc1b92b4f6cd8891995df0d4b199/header.jpg?t=1796334545",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586123649423909116/4954910.lua?ex=6b302842\u0026is=6b2ed6c2\u0026hm=c091cc332ac316d395ec2512b1f62d79d8f856b9b11e557f209760a054bc311d\u0026",
+    "discord_message_id": "1586123649662844928",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T20:49:15.4766921Z"
+  },
+  {
     "app_id": "4954911",
     "game_name": null,
     "file_name": "4954911.lua",
