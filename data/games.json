@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "3321460",
+    "game_name": "Crimson Desert Enhanced",
+    "file_name": "3321460.lua",
+    "file_size_bytes": 2939,
+    "size_text": "2\u066B9 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586153002190897234/3321460.lua?ex=6b304399\u0026is=6b2ef219\u0026hm=42f515ccc30ccca85a716620bbdf1ab30fd093dc47c9460f5366c6ce831d4da3\u0026",
+    "discord_message_id": "1586153002337701940",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T22:45:51.0766193Z"
+  },
+  {
     "app_id": "4890150",
     "game_name": "EMIT:Embrace Beyond Time",
     "file_name": "4890150.lua",
