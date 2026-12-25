@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4914110",
+    "game_name": "Case of 1980",
+    "file_name": "4914110.lua",
+    "file_size_bytes": 946,
+    "size_text": "0\u066B9 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4914110/2f5cac037189d76ec6134bd4a02e7516dcfd9878/header.jpg?t=1786399413",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586134322807701727/4914110.lua?ex=6b303233\u0026is=6b2ee0b3\u0026hm=a4c48a1cb3507fcc85ee8249acb30bf1005282414aa7e88a08a7291f1e439f30\u0026",
+    "discord_message_id": "1586134323323609268",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T21:31:37.7071718Z"
+  },
+  {
     "app_id": "4914410",
     "game_name": "A Girl A Rain",
     "file_name": "4914410.lua",
