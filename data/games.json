@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5135660",
+    "game_name": "Spear Dive",
+    "file_name": "5135660.lua",
+    "file_size_bytes": 740,
+    "size_text": "0\u066B7 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135660/5560440abafe5bc27afcb2665b462bbd6d1a5f8d/header.jpg?t=1797244973",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586121545632448585/5135660.lua?ex=6b30264d\u0026is=6b2ed4cd\u0026hm=b1650323fd7bbcafa6c227b1565141e095ece6a8cb8fe760a633d4712bc65d82\u0026",
+    "discord_message_id": "1586121545515012100",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T20:40:59.2710217Z"
+  },
+  {
     "app_id": "5136710",
     "game_name": "Goblin Smasher",
     "file_name": "5136710.lua",
