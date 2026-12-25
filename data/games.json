@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5084880",
+    "game_name": "Devil Worm",
+    "file_name": "5084880.lua",
+    "file_size_bytes": 940,
+    "size_text": "0\u066B9 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084880/3079c1a5925cd4da16ae2600ec3bdb6da9b4a62b/header.jpg?t=1787900484",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585841915121893520/5084880.lua?ex=6b2f21e0\u0026is=6b2dd060\u0026hm=09548f3894f7ef83144f08d3f188b673a96347b3ee236b3b5944c31ecf135b1d\u0026",
+    "discord_message_id": "1585841915386003646",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T02:09:37.9180202Z"
+  },
+  {
     "app_id": "5085370",
     "game_name": "Fireboy \u0026 Watergirl 2: The Light Temple",
     "file_name": "5085370.lua",
