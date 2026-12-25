@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4997480",
+    "game_name": "Mapping Creator",
+    "file_name": "4997480.lua",
+    "file_size_bytes": 1088,
+    "size_text": "1\u066B1 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997480/5bbebc401f07caa452b1b90889f74e697c803f5d/header.jpg?t=1796165906",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586101505780355336/4997480.lua?ex=6b3013a3\u0026is=6b2ec223\u0026hm=d2bfa4b7923a697864c9d7abe347e7036015628ca90bd4947de7c7e58ec599c8\u0026",
+    "discord_message_id": "1586101505671565314",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T19:21:28.9390534Z"
+  },
+  {
     "app_id": "4998370",
     "game_name": "Hatching of Gods and Demons",
     "file_name": "4998370.lua",
