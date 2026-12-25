@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4940330",
+    "game_name": "Derby Heroines: Run, Bet, Win!",
+    "file_name": "4940330.lua",
+    "file_size_bytes": 383,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940330/451aa89f16f3306ac8efdb81d2c86c294fe5599a/header.jpg?t=1786632363",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586126790567526411/4940330.lua?ex=6b302b2f\u0026is=6b2ed9af\u0026hm=5f64c80bc81a4c89b8e227f922afe63b1574fb62b826ee76760138d51b660a62\u0026",
+    "discord_message_id": "1586126790382985458",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T21:01:43.9486762Z"
+  },
+  {
     "app_id": "4940850",
     "game_name": "Kachow Kart Racing",
     "file_name": "4940850.lua",
