@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5204090",
+    "game_name": "Cozy Castle",
+    "file_name": "5204090.lua",
+    "file_size_bytes": 542,
+    "size_text": "0\u066B5 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5204090/fec17e9cb84f88007a0839df14e2ddb9830acf67/header_alt_assets_0.jpg?t=1798150394",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585819098967965767/5204090.lua?ex=6b2f0ca0\u0026is=6b2dbb20\u0026hm=45d21411d24c6c569083b4c55ec07681f51a2608c72c1f7abc7eb109839213e5\u0026",
+    "discord_message_id": "1585819098909249700",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T00:39:00.1614218Z"
+  },
+  {
     "app_id": "5204830",
     "game_name": "Deleted Wiki: Clean Up the Lost Files",
     "file_name": "5204830.lua",
