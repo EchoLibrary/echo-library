@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5088440",
+    "game_name": "Rip It! Card Collector",
+    "file_name": "5088440.lua",
+    "file_size_bytes": 359,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088440/54738880e42f47a7c14c39779ad6ad7ec9d71805/header.jpg?t=1794940648",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585836948193550336/5088440.lua?ex=6b2f1d3f\u0026is=6b2dcbbf\u0026hm=5ab90e11be1711b31c1bf6b825abeedc4d7b562f763eec4e3801296a6e52c8de\u0026",
+    "discord_message_id": "1585836948084367363",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T01:49:53.2948094Z"
+  },
+  {
     "app_id": "5088960",
     "game_name": "DISK-Y",
     "file_name": "5088960.lua",
