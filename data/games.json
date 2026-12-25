@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5076320",
+    "game_name": "Carpet Daddy",
+    "file_name": "5076320.lua",
+    "file_size_bytes": 330,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076320/997394f6437e481421fe09954659b90a4a41ff82/header.jpg?t=1797609459",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585843753715765309/5076320.lua?ex=6b2f2396\u0026is=6b2dd216\u0026hm=0734ab0014c26136f22225e0673c482ee1792883dea0beb0dc9b467c57174295\u0026",
+    "discord_message_id": "1585843753976074290",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T02:16:56.0659492Z"
+  },
+  {
     "app_id": "5080430",
     "game_name": "TV Station Tycoon",
     "file_name": "5080430.lua",
