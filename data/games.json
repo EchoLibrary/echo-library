@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4973140",
+    "game_name": "\u76D7\u5893\u8D3CGrave digging for wealth",
+    "file_name": "4973140.lua",
+    "file_size_bytes": 433,
+    "size_text": "0\u066B4 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973140/5267fab371e0c75c7b8f8131dc4ef0bd521381b2/header.jpg?t=1790557331",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586107969744142557/4973140.lua?ex=6b3019a8\u0026is=6b2ec828\u0026hm=0dca903a8263d8294d1952a6c416e60e6168854a9e8b5a06d6ce1d0a7b37a44b\u0026",
+    "discord_message_id": "1586107970142347286",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T19:47:09.9580346Z"
+  },
+  {
     "app_id": "4973460",
     "game_name": "The Ash Remembers",
     "file_name": "4973460.lua",
