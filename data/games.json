@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "5260470",
+    "game_name": "Astral Core",
+    "file_name": "5260470.lua",
+    "file_size_bytes": 325,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260470/b8db897d96e1b886d1cebf90a2a14579c49cfff7/header.jpg?t=1797673978",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1585809644394385418/5260470.lua?ex=6b2f03d2\u0026is=6b2db252\u0026hm=034084055eb3760611208cb5ac250b6b605d69b5cab56e8852df4c675107ba4b\u0026",
+    "discord_message_id": "1585809644528472085",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T00:01:26.4158086Z"
+  },
+  {
     "app_id": "5264930",
     "game_name": "Guixu Cultivation",
     "file_name": "5264930.lua",
