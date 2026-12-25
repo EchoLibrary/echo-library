@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4982640",
+    "game_name": "Groober",
+    "file_name": "4982640.lua",
+    "file_size_bytes": 314,
+    "size_text": "0\u066B3 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982640/7efa6c04f02d8b4d6dc3bc1de47b58b7fa069d67/header.jpg?t=1794693119",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586105997255249970/4982640.lua?ex=6b3017d2\u0026is=6b2ec652\u0026hm=12833ce3a5df69c4697153148c106d9787aaf7a597edd74589ff2055a39fb222\u0026",
+    "discord_message_id": "1586105997095862448",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T19:39:18.4546758Z"
+  },
+  {
     "app_id": "4982840",
     "game_name": "Tidy Wizard: A Place For Every Plate",
     "file_name": "4982840.lua",
