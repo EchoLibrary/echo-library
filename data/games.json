@@ -1,5 +1,17 @@
 [
   {
+    "app_id": "4962010",
+    "game_name": "Mall: Tidy Up Together",
+    "file_name": "4962010.lua",
+    "file_size_bytes": 976,
+    "size_text": "1\u066B0 KB",
+    "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962010/57be5990dd341b027bd3154346e9279a94e4963a/header.jpg?t=1797261895",
+    "download_url": "https://cdn.discordapp.com/attachments/1583659050829094952/1586109730076754081/4962010.lua?ex=6b301b4c\u0026is=6b2ec9cc\u0026hm=74c2fdf84e5f7bcefcba92739fdc7fab0a0abc24a95994e949b4676b7bf6747d\u0026",
+    "discord_message_id": "1586109729996931085",
+    "source_label": "Discord \u002B GitHub",
+    "published_at": "2026-12-25T19:54:09.7112173Z"
+  },
+  {
     "app_id": "4963920",
     "game_name": "Porthole - Local Port Sharing",
     "file_name": "4963920.lua",
